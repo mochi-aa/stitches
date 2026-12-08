@@ -1,0 +1,1951 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#faf9f7">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="钩织记录">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAUvElEQVR4nO2de5gU1ZXAz723Xv2Ynp5pXgMKARlklGAEBIyKIUaMA0YCPiAQAhhFkQzEIQuLmCgSQxbN5vMzifHb7Jqou5oYsxoxa1bcDUkUVEQIWYKGKDCCKPPqVz3vvftHDePwKAJUdXd1z/395ecMNberfn3vqVvnnEKWqYNAcCJwqQcgCC9CDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdSqQdwYjgHDhw455wDAEIIAB39CxyAuz9BCCGEPI5UGngXcGSQ6PifQ/foIWzD7yJccjDGOOcIIUkiRFKOntj40b/78enkzLYdyigFhHDpROGcM86Bc0yILEsIyz1/ePTv9hwho47tONT94BiHaC5HYaiVZZxzxiSJSLLqnrhsNvPBh4cPfdj6zp69lLE977WkM1mCMQdAAJSxEcMGa5FIXb/aQQMHnD2wf6o2iYkMAMAc07I4B4yLZAnnnDGOEKiKAlgCAEbt1raO/QcOvX/gg4Mfthm6/vbf9vUcfKIqfs4nziIY158zpH+/1IB+feLxKvdgjm06DkUY4xBMJiWWgzGGEFJUFQCbpv72X/fu/MueHX/evfuv77W2deTyOqWUc04IOeZKU0oZ44RgWZZrqqvOGth/VEP96PPqG849p25AfwCgjmXbTkEVcbWQZYlICgAc/ODQrt17dvzfOzt3vdNy4FB7Z8a2bUoZxogQcsw/pJQihAghsWgkVZs8d/gnRp9/7qiR54wYPkRVIwDMMk3OeWknkpLJwRgDQKoWAWC733n3xZf/uGXrn/62t8UwTIywosiyLB35/iA3xDhq3Ef+P+PcodS2bNtxMMapmuQFo0ZMvmzCpRMuTCQSjNqWZWGMg1WEc84YUxQFEzmdTv9hy7b/+f2W7Tvfbm3vYIzJkiQrskQIRggQguNGj7o+AOccGGO27ViWzTjTNHXYkLMmjP3kVZ+95Nz6oQDYNHSAkilSAjncSE3VIgB88xvb//3pDW/u2JXN5jVVUVUFYwQc2JFw7lRAXQDn4DiObpgAMKiu/zVXXT5j2udSqVpGbcuyCQnmFFPKFEXGRG5tbXvm+Zd+/eLv3j94CAAimipJkjsMfprjxwgBAsa4aVqGacXj0TGjG7503dSJ4y4AQKahlyRqLbYclFJN0wDhLW9sf+LpDZvf2M4Yj0Y0Qogbjfo8fteJBjAtK6+bA+v6fnHqFTOmfi6VqrVM3edEfWQRjLS2tj2z4aVfbdh44OBH0YiqKgrA6Ql9svFjTCnN6wbGaOK4C+ZcN3XCuAuAM8MwjlmeCk3x5HBPnKJG9u5v+f6PHvvDlm2c83gsAoAYY4H/OfcsW5aV040B/VIL58y44dqrAPgZn+IurQH9/NkX//WJZz74sDUW0RRFCcTp48EYA/BsTkcIXTrhwmW3fXnI2We5F6toU0iR5KCMqYoMiDz97IsP/9tTHelsVTwGXZFHAelWJK8bky4e23z7/MFnDzKN/GltjbhrhKpF9+1//4EfPLrp1a3RQmrRE3eey2RzyUT81gU3XnftVcCpadmkKFFIMeSglGmR6OHDrWsf+PH//vGNeCwiyzKltNB/txtXkXQmm6iKff22eV+4+grbMtx9hb/7b91fkxXtud9s/Ocf/SydySWq4kXQoieEENu2szn9M5eMW928qE+flKHngwqhTkLB5aCUapHYjp27/vHe73/wYWvxz2w3hBDbdnL5/KwZVzffPh8Bdxzn5CEIY0ySJA7ogR88+uQzv4lFo7IsFVPrbrr9HtAv9Z27lo0e1WDouUKHIIWVwzXj2RdeWvf9f0EIqapakjPbjbuadKYzF1046v41y6viUfdG94S/7N6sZrL55d+8//VtO6sTVad1D1IICCGmaXLOVy776rWNnyu0HwWcmrrNuHf9w5IkKYpSWjPgyP5ETTLx+radS1ety2TzsqKcMO5hjMmKksnml65a9/q2nTXJRKkmvJ5QShVFkSTp3vUPP/vCS1okVtBTWig5KGPdZkSjEYxxoWPPU8dxaE0ysX3n7qWr1mWzeeU4P9w5I5vNL121bvvO3TXJhOOUWOtuGGMY42g08rEfBTuxBZGDUqZp0W4zEEIl/84dg+PQZHXV9p27l61a15nJESJ1j5BzTojUmcktW7Vu+87dyeqq8Jjh4sbIH/uhRSktiB/By0Ep1SLR17a+tSasZrg4Dk1WJ7Zu3/WtdQ9JktQ9Rs5BkqRvrXto6/ZdyeoQzRk96fZjzfqHX9v6lhaJFmJ9CVgOxpiiai3vH1h930OapmCMw2mGi+M4qdrq372y9cFHHle1CKWUUqpqkQcfefx3r2xN1VY7jlPqMXri7vZqmrL6voda3j+gqFrgC3eQcrjDdRxnzfqH29o7FPnEsV6ocByaTMR/+uRzL296RYtEtUj05U2v/PTJ55KJeDjnjJ4wxhRZaWvvWLP+Yfe2PNivYpByMMZkRXvsqec2b92RqIqX/N7klEGqIq9/6NHOzs7Ozs71Dz2qKvIxiWehhVKaqIpv3rrjsaeek5WAJ4/A9jkYY7Ki7t3X8uXb7nSzKMK8oBwDIaS1rWP+7C8AwKP/8VyqNlk+ZoN7qhnjj/3o20MGn2VbZlCP+AOTg3OuqNodd35306tvVMVjBYqfBSeEEJzJ5iZdPO57315hmUZQT+aCUcyNQ1997c3fb34zHivUnZXAC0pZPBb9/eY3X33tzQAj02DkwBjbtvXDnzyFj0sTFxQLhBH64U+esm3PBwKnSwBHcePQt3bs2r1nbySihv8OpSJhjEUi6u49e9/asSuoyDQAORBClNLHf7HBTQv1f0DBmYIYY4//YoObvez/cH7l4JzJirq/pWXrjl3RSPD7MIJThzEWjWhbd+za39IiKyrnfq+FXzkY4wjhjZtey+WKkX4iODmE4Fwuv3HTawhhxvxuJfi9nIRIlmVs3LRFUWQxa5QcxkBR5I2btliWQYjfckZfcjDGJFne33Kw5cAhVZH9z2MCn3DOVEVuOXBof8tBSZZ9rvK+5OCcI4Rf3/bndCbr31NBIBAipTPZ17f9GSG/j1p8LisIAP606x1CSBltllc2bvXon3a9AwA+bx59ySFJxDD0d/cdkCVJyBESOOeyJL2774Bh6JLkK8P0zOXgnGNCMtns4dZ2n4MQBIskkcOt7ZlsFvub0f3JgaV9+w92prOSJJaVsMA5lyTSmc7u238QY18zuv9NMC42vkJIILnyvmYOANjzXovjOCFtW9RbQQg5jrPnvRY4vv3D6eB35khnspxz8UglZCDOeTqT9XkU/zukYss8pPi/NP5jDp8HEBQK/5cmgIDU7xAEhaGUAamL2OEILf4vzZnL4d6hjKwfKsvikVu44JzJsjyyfij4awPkO2YRN7Fhxf+l8TVzcOYMquuXiMeCyksT+MfN2kzEY4Pq+nHmawvKbz5HMlldk0w4jlhWQoTjsJpkIpmsLlk+B0LIcWgsFht8dp0tNklDA0LIdpzBZ9fFYjHH8TWj+0z2YQCooX6o2EEPD+7eeUP9UADk80bBlxxu1+DxY0ZFIhpjZVNcWtkwRiMRbfyYUXBq7RJPgl85KLXrhw3p3zdl2WLyKD0IIct2+vdN1Q8bQqldYjls24nG4hPHjTbNwKrwBGcMxtg0rYnjRkdjcdv319Xv5XSb/0+98jKxFRYG3O2vqVdeBpz7n8d9b4JhbNvWiOFD64cN1vXAOkMIzgCMsa6b9cMGjxg+NJBy6gCuJaWOqmqzZ3zeoVREHSUEIXAonT3j86qqURpAN7MA5MAYU8f6zCUX1Q3oa5qWCEtLAkLINK26AX0/c8lF1Akm/gumyt62nVi86is3XmOYFsZCjhKAMTJM6ys3XhOLV/kPRbuO6f8QAEAIsi1zeuMVI+uH6rohIo8igzHWdWNk/dDpjVfYlklImNo+ASDGqKyoTTfPtsVzllJgO6zp5tmyojJGg0rpDewrjjE2jfzE8WOmXnlpZzpT5BdO9WYIIZ3pzNQrL504foxp5AOctoOc/xFC1HGWLpo7qK6faYrb2mKAMTZNc1Bdv6WL5tKgn3AFLIfj2KlU6q7li2yHum/qDvD4guNAANx26F3LF6VSKcfxu19+DAF/uTHGhp6bMO7C5sXzWts6JUlMHgVEknBrW2fz4nkTxl1o6LnAp+rgLx4hxDT1WTMa51w/tbWtQwQfBcLtujzn+qmzZjSapl6I81yQbzYCsCxr5bJbZs+4uq1d+BE8hJC29o7ZM65euewWy7IKtHgXRg6EALhlGiu/vsj1Q5ICuvXu9SAASTpixtcXWaYB4Ddvw4tC9Wpyu7W7fgBCTzy9IVVTjQD8t7jrzbi7zx+1ts+5burKZbcU1Awo9Nsh3RprRVWe/OUL3/vhzySJlPwFkeWL+2pIx6F3LJ43a2ajZVoFNQOK8F7Z7reUb35929oHfvz+wQ+TiapAXvvee0AIYYQ60plBdf1WNy+aeNGFxXlvebFeV06pFol9dPjwg4888cJvN6mqqqkKDcHLOEMOQohgbJiWaZqNUyY13TKnb58+RXjdcNdfL44cAEApUxQZE/m3L//hwUee2H/gg3g0qihFfW95eUEIsSw7m8+fPXBA0y1zpnz2UkZty7KL1vaieHIAgPtGZ1WLtrW1//L5//7V8xsPHvqoKh4r2gDKCIxRZzpX17/PF6ddMXPalbW1NaaRd9+oXbQxFFUOF0qZokiYKG1t7T//z//62c9/LUtELC89wQjldGPB7GtnzWysralh1LIsp/h9ckqwvU0Idhxq6LnqRPTWhbMXfml6R2dGkkQD5C4IIZ2Z7HVfuHLxV+ckE3FDzzkOLUkHpdI8+0AIEUIoZYaev+nL102bcnlbe4fwAwAIIdlsbvyYUcuXzLdMw7ZtQkipMi9L+WAMIYQxoo6zYulNoxqGZzLZXr7RjjHWDaNvn9r7Vi8FAM5ZadMeSvzU1K2ZSySq7l6xuDpRZVm9Nz/ZrXFVFeX+Nc2p2hrHtkueEFP6R+oYE0PPDx829M47bjatgDMSygvDtFY0LThv5AjD0EtuBoRBDgAghBh6bvKki5ff/pW29s5e2GeMEJLOZOfdeE3jlMl6sfa4/i6hkAPcBweGPmvm1BumT2lt611+SIR0pjOTPj226Za5pqFL4TADwiMHuAVbtt18+/wxFzRksrle0v6WYJzL60OHDLpn5RLHcUK1qIboAiCEKHU0TVu7akmyOmFZpY/ICg1CyHIcTVPXrvpasjpBabjaWITr7GOMTUMfNHDg9+5dzhhnjIXqZAUOQmBZ9oqmBQ3n1ht6kFUFgRCu0cCR4PST5zesaFqQyeYqWA5Jkto70rfOv75xymQ9H5YgtCehkwO6gtP89GlTZs+4ulLroyRJamvvmDbl8oVzZxpGPpwBeBjlAHcxtozmJfPHjxmVzYbxW+UHQkgmkx3VMHzF0puo44S20W945eCMAcB9q5f27VOrG5VTnI0QsiyrOlF194rFiUSV/85dhSO8Zxxj7Nh2qrbm/jXNqqJUTDdLhJBl2XfecfPwYUMNPY9xeCfF8MoBbv2coZ83csSKpgWGaZV6OAEgSaS1rePWBTdMnnRxOIPQnoRaDgAghOh6rnHK5Hk3XpPOZMMZuJ0ikkRa2zpvnH7VwrkzTd8vfS0CYZcDACRCTENvWjR30qfHtnekw39OTwghOJPNjbmgoXnJfBqynVAvykAO6NpZd+5ZueT8kcMzmbDPxsfjxhk1yeq1q5Zomha2nVAvykUORKmdrE7cveK2ckz7QAgs21m7asmggQPNcDyOPxXKY5RwdNqHZdll5IYkkbb2dPPieePHfqpoJSeBUDZygBuc5nOTJ11864Ib2jvSZZFz6gahN0yfMmvmVNMoSKOEwlFOcgCAJBHT0BfOnTltyuWH29pD7gchOJvNj/vUec23z3fscprtXMpMDgBACNyc5LGjz8tks6FN+3B71PfpU/NP9zSrqlIuQWhPQnpmT4Kb9pFIVK29c0lNstoKZdopQogxxjms++ayVG2NVZ7t88pvxNDVeSw/aODAtauWWLa7ZxAuPxBCmWxuRdOC0ec3GHq+vEKNbspSDjiS9jF+7KeaF89rbe8M1eLiNgadPePq6dOmmEa5mgHlKwd8nJPcOGdmY0dnOiTXoLtkrXnJfMsyQrjknTplLAcAIAS2bX+j6aaQpH0cW7JW5mmO5S4HYpQC8PtWL+3XN1XatskhLFnzSXmPHrrTPlK137lrKedQ2pzksJWs+aTsPwAcuXkZPaqUOcnhLFnzSSXIAT1ykr80szFd9Gr90Jas+aRC5AD3PVaG/o2mr1528ZjOdKZoVyjMJWs+qSg5EALHtu5ZuWTokEG5vE4Kv+qHvGTNJ5UjBxzZWU9WJ9au+pqmqVbhc5JDXrLmk4r6MHAkOG04t35F04JCp32Ev2TNJ5UmBxxJ+2icMvnW+dcXLu2jLErWfFKBcgCAJBHDyLtpH4VoRVcuJWs+qUw5AACjQrWiK6OSNZ9UrByFa0VXRiVrPqlYOaAwrejKq2TNJ5UsBwTdiq7sStZ8UuFyQHCt6MqxZM0nlS8HBNGKrkxL1nzSS+Tw24quTEvWfNIrPiT4a0VXviVrPuktcsCZtqIr65I1n/QiOeD0W9GVe8maT3qXHHA6regqoGTNJ71RjlNpRVcZJWs+6XUfGE6tFV1llKz5pDfKAX+vFV3FlKz5pJfKAd6t6CqpZM0nvVcOOFErugorWfNJr5YDjm5Fl83mGWOVVLLmk1794aFnK7p/uC2RiKczuRVLF1ZMyZpPSvBG6hBCKdUisedffPkvb7+7/Gs39ao98pMg5OiCcy5LEsIonK2CSkKoG64VE4SQ7Tjuf5R6LGFByPExQotj6O0xl+AkCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSe/D8ZZdVij/uT3QAAAABJRU5ErkJggg==">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22%E9%92%A9%E7%BB%87%E8%AE%B0%E5%BD%95%22%2C%20%22short_name%22%3A%20%22%E9%92%A9%E7%BB%87%E8%AE%B0%E5%BD%95%22%2C%20%22start_url%22%3A%20%22.%22%2C%20%22scope%22%3A%20%22.%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22orientation%22%3A%20%22portrait%22%2C%20%22background_color%22%3A%20%22%23faf9f7%22%2C%20%22theme_color%22%3A%20%22%23faf9f7%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAUvElEQVR4nO2de5gU1ZXAz723Xv2Ynp5pXgMKARlklGAEBIyKIUaMA0YCPiAQAhhFkQzEIQuLmCgSQxbN5vMzifHb7Jqou5oYsxoxa1bcDUkUVEQIWYKGKDCCKPPqVz3vvftHDePwKAJUdXd1z/395ecMNberfn3vqVvnnEKWqYNAcCJwqQcgCC9CDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdCDoEnQg6BJ0IOgSdSqQdwYjgHDhw455wDAEIIAB39CxyAuz9BCCGEPI5UGngXcGSQ6PifQ/foIWzD7yJccjDGOOcIIUkiRFKOntj40b/78enkzLYdyigFhHDpROGcM86Bc0yILEsIyz1/ePTv9hwho47tONT94BiHaC5HYaiVZZxzxiSJSLLqnrhsNvPBh4cPfdj6zp69lLE977WkM1mCMQdAAJSxEcMGa5FIXb/aQQMHnD2wf6o2iYkMAMAc07I4B4yLZAnnnDGOEKiKAlgCAEbt1raO/QcOvX/gg4Mfthm6/vbf9vUcfKIqfs4nziIY158zpH%2B/1IB%2BfeLxKvdgjm06DkUY4xBMJiWWgzGGEFJUFQCbpv72X/fu/MueHX/evfuv77W2deTyOqWUc04IOeZKU0oZ44RgWZZrqqvOGth/VEP96PPqG849p25AfwCgjmXbTkEVcbWQZYlICgAc/ODQrt17dvzfOzt3vdNy4FB7Z8a2bUoZxogQcsw/pJQihAghsWgkVZs8d/gnRp9/7qiR54wYPkRVIwDMMk3OeWknkpLJwRgDQKoWAWC733n3xZf/uGXrn/62t8UwTIywosiyLB35/iA3xDhq3Ef%2BP%2BPcodS2bNtxMMapmuQFo0ZMvmzCpRMuTCQSjNqWZWGMg1WEc84YUxQFEzmdTv9hy7b/%2Bf2W7Tvfbm3vYIzJkiQrskQIRggQguNGj7o%2BAOccGGO27ViWzTjTNHXYkLMmjP3kVZ%2B95Nz6oQDYNHSAkilSAjncSE3VIgB88xvb//3pDW/u2JXN5jVVUVUFYwQc2JFw7lRAXQDn4DiObpgAMKiu/zVXXT5j2udSqVpGbcuyCQnmFFPKFEXGRG5tbXvm%2BZd%2B/eLv3j94CAAimipJkjsMfprjxwgBAsa4aVqGacXj0TGjG7503dSJ4y4AQKahlyRqLbYclFJN0wDhLW9sf%2BLpDZvf2M4Yj0Y0Qogbjfo8fteJBjAtK6%2BbA%2Bv6fnHqFTOmfi6VqrVM3edEfWQRjLS2tj2z4aVfbdh44OBH0YiqKgrA6Ql9svFjTCnN6wbGaOK4C%2BZcN3XCuAuAM8MwjlmeCk3x5HBPnKJG9u5v%2Bf6PHvvDlm2c83gsAoAYY4H/OfcsW5aV040B/VIL58y44dqrAPgZn%2BIurQH9/NkX//WJZz74sDUW0RRFCcTp48EYA/BsTkcIXTrhwmW3fXnI2We5F6toU0iR5KCMqYoMiDz97IsP/9tTHelsVTwGXZFHAelWJK8bky4e23z7/MFnDzKN/GltjbhrhKpF9%2B1//4EfPLrp1a3RQmrRE3eey2RzyUT81gU3XnftVcCpadmkKFFIMeSglGmR6OHDrWsf%2BPH//vGNeCwiyzKltNB/txtXkXQmm6iKff22eV%2B4%2BgrbMtx9hb/7b91fkxXtud9s/Ocf/SydySWq4kXQoieEENu2szn9M5eMW928qE%2BflKHngwqhTkLB5aCUapHYjp27/vHe73/wYWvxz2w3hBDbdnL5/KwZVzffPh8Bdxzn5CEIY0ySJA7ogR88%2BuQzv4lFo7IsFVPrbrr9HtAv9Z27lo0e1WDouUKHIIWVwzXj2RdeWvf9f0EIqapakjPbjbuadKYzF1046v41y6viUfdG94S/7N6sZrL55d%2B8//VtO6sTVad1D1IICCGmaXLOVy776rWNnyu0HwWcmrrNuHf9w5IkKYpSWjPgyP5ETTLx%2BradS1ety2TzsqKcMO5hjMmKksnml65a9/q2nTXJRKkmvJ5QShVFkSTp3vUPP/vCS1okVtBTWig5KGPdZkSjEYxxoWPPU8dxaE0ysX3n7qWr1mWzeeU4P9w5I5vNL121bvvO3TXJhOOUWOtuGGMY42g08rEfBTuxBZGDUqZp0W4zEEIl/84dg%2BPQZHXV9p27l61a15nJESJ1j5BzTojUmcktW7Vu%2B87dyeqq8Jjh4sbIH/uhRSktiB/By0Ep1SLR17a%2BtSasZrg4Dk1WJ7Zu3/WtdQ9JktQ9Rs5BkqRvrXto6/ZdyeoQzRk96fZjzfqHX9v6lhaJFmJ9CVgOxpiiai3vH1h930OapmCMw2mGi%2BM4qdrq372y9cFHHle1CKWUUqpqkQcfefx3r2xN1VY7jlPqMXri7vZqmrL6voda3j%2BgqFrgC3eQcrjDdRxnzfqH29o7FPnEsV6ocByaTMR/%2BuRzL296RYtEtUj05U2v/PTJ55KJeDjnjJ4wxhRZaWvvWLP%2BYfe2PNivYpByMMZkRXvsqec2b92RqIqX/N7klEGqIq9/6NHOzs7Ozs71Dz2qKvIxiWehhVKaqIpv3rrjsaeek5WAJ4/A9jkYY7Ki7t3X8uXb7nSzKMK8oBwDIaS1rWP%2B7C8AwKP/8VyqNlk%2BZoN7qhnjj/3o20MGn2VbZlCP%2BAOTg3OuqNodd35306tvVMVjBYqfBSeEEJzJ5iZdPO57315hmUZQT%2BaCUcyNQ1997c3fb34zHivUnZXAC0pZPBb9/eY3X33tzQAj02DkwBjbtvXDnzyFj0sTFxQLhBH64U%2Besm3PBwKnSwBHcePQt3bs2r1nbySihv8OpSJhjEUi6u49e9/asSuoyDQAORBClNLHf7HBTQv1f0DBmYIYY4//YoObvez/cH7l4JzJirq/pWXrjl3RSPD7MIJThzEWjWhbd%2Bza39IiKyrnfq%2BFXzkY4wjhjZtey%2BWKkX4iODmE4Fwuv3HTawhhxvxuJfi9nIRIlmVs3LRFUWQxa5QcxkBR5I2btliWQYjfckZfcjDGJFne33Kw5cAhVZH9z2MCn3DOVEVuOXBof8tBSZZ9rvK%2B5OCcI4Rf3/bndCbr31NBIBAipTPZ17f9GSG/j1p8LisIAP606x1CSBltllc2bvXon3a9AwA%2Bbx59ySFJxDD0d/cdkCVJyBESOOeyJL2774Bh6JLkK8P0zOXgnGNCMtns4dZ2n4MQBIskkcOt7ZlsFvub0f3JgaV9%2Bw92prOSJJaVsMA5lyTSmc7u238QY18zuv9NMC42vkJIILnyvmYOANjzXovjOCFtW9RbQQg5jrPnvRY4vv3D6eB35khnspxz8UglZCDOeTqT9XkU/zukYss8pPi/NP5jDp8HEBQK/5cmgIDU7xAEhaGUAamL2OEILf4vzZnL4d6hjKwfKsvikVu44JzJsjyyfij4awPkO2YRN7Fhxf%2Bl8TVzcOYMquuXiMeCyksT%2BMfN2kzEY4Pq%2BnHmawvKbz5HMlldk0w4jlhWQoTjsJpkIpmsLlk%2BB0LIcWgsFht8dp0tNklDA0LIdpzBZ9fFYjHH8TWj%2B0z2YQCooX6o2EEPD%2B7eeUP9UADk80bBlxxu1%2BDxY0ZFIhpjZVNcWtkwRiMRbfyYUXBq7RJPgl85KLXrhw3p3zdl2WLyKD0IIct2%2BvdN1Q8bQqldYjls24nG4hPHjTbNwKrwBGcMxtg0rYnjRkdjcdv319Xv5XSb/0%2B98jKxFRYG3O2vqVdeBpz7n8d9b4JhbNvWiOFD64cN1vXAOkMIzgCMsa6b9cMGjxg%2BNJBy6gCuJaWOqmqzZ3zeoVREHSUEIXAonT3j86qqURpAN7MA5MAYU8f6zCUX1Q3oa5qWCEtLAkLINK26AX0/c8lF1Akm/gumyt62nVi86is3XmOYFsZCjhKAMTJM6ys3XhOLV/kPRbuO6f8QAEAIsi1zeuMVI%2BuH6rohIo8igzHWdWNk/dDpjVfYlklImNo%2BASDGqKyoTTfPtsVzllJgO6zp5tmyojJGg0rpDewrjjE2jfzE8WOmXnlpZzpT5BdO9WYIIZ3pzNQrL504foxp5AOctoOc/xFC1HGWLpo7qK6faYrb2mKAMTZNc1Bdv6WL5tKgn3AFLIfj2KlU6q7li2yHum/qDvD4guNAANx26F3LF6VSKcfxu19%2BDAF/uTHGhp6bMO7C5sXzWts6JUlMHgVEknBrW2fz4nkTxl1o6LnAp%2BrgLx4hxDT1WTMa51w/tbWtQwQfBcLtujzn%2BqmzZjSapl6I81yQbzYCsCxr5bJbZs%2B4uq1d%2BBE8hJC29o7ZM65euewWy7IKtHgXRg6EALhlGiu/vsj1Q5ICuvXu9SAASTpixtcXWaYB4Ddvw4tC9Wpyu7W7fgBCTzy9IVVTjQD8t7jrzbi7zx%2B1ts%2B5burKZbcU1Awo9Nsh3RprRVWe/OUL3/vhzySJlPwFkeWL%2B2pIx6F3LJ43a2ajZVoFNQOK8F7Z7reUb35929oHfvz%2BwQ%2BTiapAXvvee0AIYYQ60plBdf1WNy%2BaeNGFxXlvebFeV06pFol9dPjwg4888cJvN6mqqqkKDcHLOEMOQohgbJiWaZqNUyY13TKnb58%2BRXjdcNdfL44cAEApUxQZE/m3L//hwUee2H/gg3g0qihFfW95eUEIsSw7m8%2BfPXBA0y1zpnz2UkZty7KL1vaieHIAgPtGZ1WLtrW1//L5//7V8xsPHvqoKh4r2gDKCIxRZzpX17/PF6ddMXPalbW1NaaRd9%2BoXbQxFFUOF0qZokiYKG1t7T//z//62c9/LUtELC89wQjldGPB7GtnzWysralh1LIsp/h9ckqwvU0Idhxq6LnqRPTWhbMXfml6R2dGkkQD5C4IIZ2Z7HVfuHLxV%2BckE3FDzzkOLUkHpdI8%2B0AIEUIoZYaev%2BnL102bcnlbe4fwAwAIIdlsbvyYUcuXzLdMw7ZtQkipMi9L%2BWAMIYQxoo6zYulNoxqGZzLZXr7RjjHWDaNvn9r7Vi8FAM5ZadMeSvzU1K2ZSySq7l6xuDpRZVm9Nz/ZrXFVFeX%2BNc2p2hrHtkueEFP6R%2BoYE0PPDx829M47bjatgDMSygvDtFY0LThv5AjD0EtuBoRBDgAghBh6bvKki5ff/pW29s5e2GeMEJLOZOfdeE3jlMl6sfa4/i6hkAPcBweGPmvm1BumT2lt611%2BSIR0pjOTPj226Za5pqFL4TADwiMHuAVbtt18%2B/wxFzRksrle0v6WYJzL60OHDLpn5RLHcUK1qIboAiCEKHU0TVu7akmyOmFZpY/ICg1CyHIcTVPXrvpasjpBabjaWITr7GOMTUMfNHDg9%2B5dzhhnjIXqZAUOQmBZ9oqmBQ3n1ht6kFUFgRCu0cCR4PST5zesaFqQyeYqWA5Jkto70rfOv75xymQ9H5YgtCehkwO6gtP89GlTZs%2B4ulLroyRJamvvmDbl8oVzZxpGPpwBeBjlAHcxtozmJfPHjxmVzYbxW%2BUHQkgmkx3VMHzF0puo44S20W945eCMAcB9q5f27VOrG5VTnI0QsiyrOlF194rFiUSV/85dhSO8Zxxj7Nh2qrbm/jXNqqJUTDdLhJBl2XfecfPwYUMNPY9xeCfF8MoBbv2coZ83csSKpgWGaZV6OAEgSaS1rePWBTdMnnRxOIPQnoRaDgAghOh6rnHK5Hk3XpPOZMMZuJ0ikkRa2zpvnH7VwrkzTd8vfS0CYZcDACRCTENvWjR30qfHtnekw39OTwghOJPNjbmgoXnJfBqynVAvykAO6NpZd%2B5ZueT8kcMzmbDPxsfjxhk1yeq1q5Zomha2nVAvykUORKmdrE7cveK2ckz7QAgs21m7asmggQPNcDyOPxXKY5RwdNqHZdll5IYkkbb2dPPieePHfqpoJSeBUDZygBuc5nOTJ11864Ib2jvSZZFz6gahN0yfMmvmVNMoSKOEwlFOcgCAJBHT0BfOnTltyuWH29pD7gchOJvNj/vUec23z3fscprtXMpMDgBACNyc5LGjz8tks6FN%2B3B71PfpU/NP9zSrqlIuQWhPQnpmT4Kb9pFIVK29c0lNstoKZdopQogxxjms%2B%2BayVG2NVZ7t88pvxNDVeSw/aODAtauWWLa7ZxAuPxBCmWxuRdOC0ec3GHq%2BvEKNbspSDjiS9jF%2B7KeaF89rbe8M1eLiNgadPePq6dOmmEa5mgHlKwd8nJPcOGdmY0dnOiTXoLtkrXnJfMsyQrjknTplLAcAIAS2bX%2Bj6aaQpH0cW7JW5mmO5S4HYpQC8PtWL%2B3XN1XatskhLFnzSXmPHrrTPlK137lrKedQ2pzksJWs%2BaTsPwAcuXkZPaqUOcnhLFnzSSXIAT1ykr80szFd9Gr90Jas%2BaRC5AD3PVaG/o2mr1528ZjOdKZoVyjMJWs%2BqSg5EALHtu5ZuWTokEG5vE4Kv%2BqHvGTNJ5UjBxzZWU9WJ9au%2BpqmqVbhc5JDXrLmk4r6MHAkOG04t35F04JCp32Ev2TNJ5UmBxxJ%2B2icMvnW%2BdcXLu2jLErWfFKBcgCAJBHDyLtpH4VoRVcuJWs%2BqUw5AACjQrWiK6OSNZ9UrByFa0VXRiVrPqlYOaAwrejKq2TNJ5UsBwTdiq7sStZ8UuFyQHCt6MqxZM0nlS8HBNGKrkxL1nzSS%2BTw24quTEvWfNIrPiT4a0VXviVrPuktcsCZtqIr65I1n/QiOeD0W9GVe8maT3qXHHA6regqoGTNJ71RjlNpRVcZJWs%2B6XUfGE6tFV1llKz5pDfKAX%2BvFV3FlKz5pJfKAd6t6CqpZM0nvVcOOFErugorWfNJr5YDjm5Fl83mGWOVVLLmk1794aFnK7p/uC2RiKczuRVLF1ZMyZpPSvBG6hBCKdUisedffPkvb7%2B7/Gs39ao98pMg5OiCcy5LEsIonK2CSkKoG64VE4SQ7Tjuf5R6LGFByPExQotj6O0xl%2BAkCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSeCDkEngg5BJ4IOQSe/D8ZZdVij/uT3QAAAABJRU5ErkJggg%3D%3D%22%2C%20%22sizes%22%3A%20%22180x180%22%2C%20%22type%22%3A%20%22image/png%22%2C%20%22purpose%22%3A%20%22any%22%7D%5D%7D">
+<title>钩织记录 · 花样提示</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500&display=swap">
+<style>
+/* ==========================================================
+   Korean Minimal
+   暖白 #faf9f7 / 石板蓝 #3d4a5c / 腮红 #d4a5a5
+   鼠尾草 #a8c5b8 / 沙色 #e8d4b8
+   细线、留白、大圆角、超浅阴影、慵懒过渡
+   ========================================================== */
+:root{
+  --slate:#3d4a5c;
+  --bg:#faf9f7;
+  --surface:#ffffff;
+  --blush:#d4a5a5;
+  --sage:#a8c5b8;
+  --sand:#e8d4b8;
+  --line:rgba(61,74,92,.10);
+  --line-soft:rgba(61,74,92,.065);
+  --muted:rgba(61,74,92,.62);
+  --faint:rgba(61,74,92,.38);
+  --shadow-sm:0 1px 2px rgba(61,74,92,.04);
+  --shadow:0 4px 12px rgba(61,74,92,.06);
+  --shadow-lg:0 8px 24px rgba(61,74,92,.08);
+  --r:16px;
+  --r-lg:22px;
+  --r-xl:28px;
+  --ease:cubic-bezier(.4,0,.2,1);
+  --font:"Noto Sans SC",-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{
+  font-family:var(--font);
+  font-weight:300;
+  color:var(--slate);
+  background:var(--bg);
+  letter-spacing:.012em;
+  line-height:1.75;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(96px + env(safe-area-inset-bottom));
+}
+
+/* ---------- 布局 ---------- */
+.app{max-width:520px;margin:0 auto;padding:0 22px}
+@media (min-width:600px){
+  .app{padding:0 32px}
+}
+.page{display:none;padding-top:12px;animation:fadeUp .55s var(--ease)}
+.page.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:20;
+  display:flex;align-items:center;gap:12px;
+  padding:14px 0 12px;
+  background:var(--bg);
+  border-bottom:1px solid var(--line-soft);
+}
+.brand{
+  flex:1;min-width:0;
+  font-size:.94rem;font-weight:400;letter-spacing:.14em;color:var(--slate);
+}
+.page-title{
+  flex:1;min-width:0;text-align:center;
+  font-size:.95rem;font-weight:400;letter-spacing:.06em;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.topbar .spacer{width:56px}
+
+/* ---------- 按钮 ---------- */
+.btn{
+  appearance:none;border:1px solid var(--line);
+  background:var(--surface);color:var(--slate);
+  border-radius:var(--r);padding:12px 20px;
+  font-family:inherit;font-size:.9rem;font-weight:400;letter-spacing:.04em;
+  box-shadow:var(--shadow-sm);cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  transition:all .3s ease-in-out;
+  min-height:44px;
+}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn:active{transform:scale(.98);background:rgba(61,74,92,.04)}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(212,165,165,.22)}
+.btn.primary{background:var(--slate);color:#faf9f7;border-color:var(--slate)}
+.btn.primary:hover{background:#35414f;box-shadow:var(--shadow)}
+.btn.primary:active{background:#2d3843}
+.btn.small{padding:9px 16px;font-size:.82rem;min-height:38px;border-radius:12px}
+.btn.saved{color:#5d7d6e;border-color:rgba(168,197,184,.7);background:rgba(168,197,184,.12)}
+.btn:disabled{opacity:.38;cursor:not-allowed;transform:none;box-shadow:none}
+
+.link-btn{
+  appearance:none;border:none;background:none;cursor:pointer;
+  font-family:inherit;font-size:.82rem;font-weight:400;letter-spacing:.04em;
+  color:var(--muted);padding:6px 4px;border-radius:8px;
+  transition:color .3s ease-in-out;
+}
+.link-btn:hover{color:var(--slate)}
+
+/* ---------- Hero ---------- */
+.hero{padding:52px 0 8px}
+.hero h1{
+  font-size:2.2rem;font-weight:300;letter-spacing:.1em;line-height:1.35;
+  color:var(--slate);
+}
+.hero p{margin-top:14px;font-size:.88rem;color:var(--muted);letter-spacing:.03em}
+
+/* ---------- 统计 ---------- */
+.stats{display:flex;gap:12px;margin-top:36px}
+.stat{
+  flex:1;background:var(--surface);
+  border:1px solid var(--line-soft);border-radius:var(--r-lg);
+  padding:22px 18px;box-shadow:var(--shadow-sm);
+}
+.stat b{display:block;font-size:1.7rem;font-weight:300;line-height:1.2;color:var(--slate)}
+.stat span{display:block;margin-top:4px;font-size:.76rem;color:var(--faint);letter-spacing:.06em}
+
+/* ---------- 列表 ---------- */
+.list{margin-top:30px;display:flex;flex-direction:column;gap:12px}
+.item{position:relative;border-radius:var(--r-lg);overflow:hidden}
+.swipe-actions{position:absolute;inset:0 0 0 auto;display:flex;width:140px}
+.act{
+  flex:1;border:none;cursor:pointer;font-family:inherit;
+  font-size:.76rem;font-weight:400;letter-spacing:.04em;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  color:var(--slate);transition:background .3s ease-in-out;
+}
+.act svg{width:18px;height:18px}
+.act.rename{background:rgba(61,74,92,.055)}
+.act.del{background:rgba(212,165,165,.22);color:#7d4f4f}
+.item.opened::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:32px;z-index:2;pointer-events:none;
+  background:linear-gradient(90deg,var(--bg),rgba(250,249,247,0));
+  border-radius:var(--r-lg) 0 0 var(--r-lg);
+}
+.item.opened .card{transform:translateX(-140px)}
+
+.card{
+  position:relative;z-index:1;
+  background:var(--surface);
+  border:1px solid var(--line-soft);
+  border-radius:var(--r-lg);
+  box-shadow:var(--shadow-sm);
+  transition:transform .3s ease-in-out, box-shadow .3s ease-in-out;
+}
+.card.dragging{transition:none}
+
+.proj{display:flex;align-items:center;gap:16px;padding:18px;cursor:pointer}
+.proj:hover{box-shadow:var(--shadow)}
+.p-ico{
+  width:42px;height:42px;flex:none;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--slate);
+  background:rgba(212,165,165,.13);
+}
+.p-ico svg{width:20px;height:20px}
+.p-main{flex:1;min-width:0}
+.p-name{
+  font-size:.95rem;font-weight:400;letter-spacing:.02em;color:var(--slate);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.p-meta{margin-top:4px;font-size:.76rem;color:var(--faint);display:flex;gap:8px;align-items:center}
+.p-meta i{width:3px;height:3px;border-radius:50%;background:var(--blush);display:inline-block}
+.p-edit{
+  width:36px;height:36px;flex:none;border-radius:12px;
+  border:1px solid var(--line-soft);background:transparent;color:var(--muted);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  transition:all .3s ease-in-out;
+}
+.p-edit svg{width:15px;height:15px}
+.p-edit:hover{background:rgba(61,74,92,.04);color:var(--slate)}
+.p-edit:active{transform:scale(.96)}
+
+/* 空态 */
+.empty{
+  text-align:center;padding:56px 26px;
+  border:1px dashed rgba(61,74,92,.14);border-radius:var(--r-xl);
+  color:var(--muted);
+}
+.empty .ico{width:34px;height:34px;margin:0 auto 18px;color:rgba(61,74,92,.22)}
+.empty .ico svg{width:100%;height:100%}
+.empty p{font-size:.86rem;line-height:2}
+
+/* 新建 */
+.add-btn{
+  width:100%;margin-top:16px;padding:18px;min-height:56px;
+  border:1px dashed rgba(61,74,92,.16);border-radius:var(--r-lg);
+  background:transparent;color:var(--muted);
+  font-family:inherit;font-size:.9rem;font-weight:400;letter-spacing:.06em;
+  cursor:pointer;transition:all .3s ease-in-out;
+}
+.add-btn:hover{background:rgba(61,74,92,.025);color:var(--slate);border-color:rgba(61,74,92,.24)}
+.add-btn:active{transform:scale(.99)}
+
+/* ---------- 计数器 ---------- */
+.counter{
+  margin-top:28px;padding:36px 24px 30px;text-align:center;
+  background:var(--surface);border:1px solid var(--line-soft);
+  border-radius:var(--r-xl);box-shadow:var(--shadow-sm);
+}
+.counter .cap{font-size:.72rem;letter-spacing:.16em;color:rgba(61,74,92,.46)}
+.counter .dial{
+  margin:13px 0 2px;padding:14px 18px 8px;border-radius:24px;
+  background:rgba(61,74,92,.038);
+  display:flex;align-items:flex-end;justify-content:center;gap:8px;
+}
+.counter .num{
+  font-size:clamp(3.6rem,17vw,5.2rem);font-weight:500;line-height:.95;
+  letter-spacing:-.02em;color:#2b3644;
+  font-variant-numeric:tabular-nums;
+  transition:opacity .3s ease-in-out,transform .18s ease-in-out;
+}
+.counter .num.dim{opacity:.3;transform:scale(.94)}
+.counter .unit{font-size:.88rem;color:var(--muted);letter-spacing:.04em;padding-bottom:6px}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:20px;margin-top:24px}
+.round{
+  width:64px;height:64px;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);color:var(--slate);
+  font-family:inherit;font-size:1.5rem;font-weight:300;line-height:1;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:var(--shadow-sm);
+  transition:all .3s ease-in-out;
+}
+.round:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.round:active{transform:scale(.97);background:rgba(61,74,92,.04)}
+.round.primary{background:var(--slate);color:#faf9f7;border-color:var(--slate)}
+.round.primary:hover{background:#35414f}
+.round.primary:active{background:#2d3843}
+.round:disabled{opacity:.3;cursor:not-allowed;transform:none;box-shadow:none}
+
+/* ---------- 通用卡片 ---------- */
+.block{
+  margin-top:18px;padding:24px 22px;
+  background:var(--surface);border:1px solid var(--line-soft);
+  border-radius:var(--r-xl);box-shadow:var(--shadow-sm);
+}
+.block-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.block-title{font-size:.8rem;font-weight:400;letter-spacing:.14em;color:var(--muted)}
+
+/* ---------- 花样提示 ---------- */
+.pat-row{
+  margin-top:18px;display:flex;align-items:baseline;gap:10px;
+  font-size:.82rem;color:var(--muted);
+}
+.pat-row b{font-size:.82rem;font-weight:400;color:var(--slate)}
+.pat-main{
+  margin-top:10px;
+  font-size:1.18rem;font-weight:400;line-height:1.9;letter-spacing:.02em;
+  color:var(--slate);min-height:2.1rem;
+}
+.pat-main .none{color:var(--faint);font-size:.88rem;font-weight:300;line-height:1.9}
+.pat-list{display:flex;flex-direction:column;gap:10px}
+.pat-list .line{display:flex;gap:10px;align-items:baseline}
+.pat-list .line i{width:4px;height:4px;border-radius:50%;background:var(--blush);flex:none;margin-top:11px}
+.pat-list .body{flex:1;min-width:0}
+.pat-list .body .t{font-size:1.05rem;line-height:1.75}
+.pat-list .body .def{
+  display:block;margin-top:2px;font-size:.78rem;line-height:1.7;
+  color:rgba(61,74,92,.45);letter-spacing:.01em;
+}
+.pat-next{
+  margin-top:20px;padding-top:16px;border-top:1px solid var(--line-soft);
+  display:flex;flex-direction:column;gap:7px;
+}
+.pat-next .nx{display:flex;gap:12px;font-size:.8rem}
+.pat-next .nx span:first-child{width:56px;flex:none;color:rgba(61,74,92,.45)}
+.pat-next .nx span:last-child{flex:1;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ---------- 输入 ---------- */
+.field{
+  width:100%;margin-top:14px;padding:14px 16px;
+  font-family:inherit;font-size:.9rem;font-weight:300;letter-spacing:.02em;
+  color:var(--slate);background:var(--bg);
+  border:1px solid var(--line);border-radius:var(--r);
+  outline:none;resize:vertical;min-height:96px;line-height:1.8;
+  transition:border-color .3s ease-in-out, box-shadow .3s ease-in-out;
+}
+.field::placeholder{color:rgba(61,74,92,.3)}
+.field:focus{border-color:rgba(212,165,165,.6);box-shadow:0 0 0 3px rgba(212,165,165,.12)}
+.field.one{min-height:0;padding:13px 18px;border-radius:var(--r)}
+
+/* ---------- 历史 ---------- */
+.hist{display:flex;flex-direction:column;margin-top:8px}
+.hist-item{padding:16px 0;border-bottom:1px solid var(--line-soft)}
+.hist-item:last-child{border-bottom:none}
+.hist-head{display:flex;align-items:baseline;gap:10px;font-size:.82rem;color:var(--slate)}
+.hist-head .r{font-weight:400;letter-spacing:.02em}
+.hist-head .time{margin-left:auto;font-size:.74rem;color:var(--faint)}
+.hist-note{margin-top:5px;font-size:.84rem;color:var(--muted);word-break:break-word}
+.hist-note.mute{color:rgba(61,74,92,.28)}
+.empty-line{padding:22px 0 6px;font-size:.84rem;color:var(--faint);line-height:1.9}
+
+/* ---------- 底部导航 ---------- */
+.tabbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  background:var(--bg);border-top:1px solid var(--line-soft);
+  padding:10px 18px calc(10px + env(safe-area-inset-bottom));
+  display:flex;gap:10px;justify-content:center;
+}
+.tab{
+  flex:1;max-width:190px;border:none;background:none;cursor:pointer;
+  font-family:inherit;font-size:.74rem;font-weight:300;letter-spacing:.08em;
+  color:var(--faint);
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  padding:9px 6px;border-radius:14px;
+  transition:all .3s ease-in-out;
+}
+.tab svg{width:19px;height:19px}
+.tab:hover{color:var(--muted);background:rgba(61,74,92,.025)}
+.tab.active{color:var(--slate);background:rgba(61,74,92,.05)}
+
+/* ---------- 弹窗 ---------- */
+.mask{
+  position:fixed;inset:0;z-index:200;display:none;
+  align-items:flex-end;justify-content:center;
+  background:rgba(61,74,92,.16);
+  padding:16px 14px calc(16px + env(safe-area-inset-bottom));
+}
+.mask.show{display:flex;animation:fadeIn .4s var(--ease)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.sheet{
+  width:100%;max-width:460px;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--r-xl);
+  padding:30px 24px 24px;box-shadow:var(--shadow-lg);
+  animation:sheetUp .5s var(--ease);
+}
+@keyframes sheetUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.sheet h2{font-size:1.05rem;font-weight:400;letter-spacing:.06em;text-align:center;color:var(--slate)}
+.sheet .sub{text-align:center;font-size:.78rem;color:var(--faint);margin-top:8px}
+.field-label{display:block;font-size:.78rem;color:var(--muted);letter-spacing:.08em;margin:26px 0 0}
+.icon-pick{display:flex;gap:8px;margin-top:12px}
+.icon-opt{
+  flex:1 1 0;min-width:0;aspect-ratio:1;border-radius:14px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;color:var(--muted);
+  background:var(--bg);border:1px solid var(--line-soft);
+  transition:all .3s ease-in-out;
+}
+.icon-opt svg{width:56%;height:56%;max-width:22px;max-height:22px}
+.icon-opt:hover{color:var(--slate)}
+.icon-opt.on{color:var(--slate);background:rgba(212,165,165,.16);border-color:rgba(212,165,165,.65)}
+.sheet-actions{display:flex;gap:10px;margin-top:28px}
+.sheet-actions .btn{flex:1}
+.confirm-text{text-align:center;font-size:.88rem;color:var(--muted);margin-top:16px;line-height:2}
+
+/* ---------- 规则编辑 ---------- */
+.hint{font-size:.82rem;color:var(--muted);line-height:2}
+
+/* 分段选择 */
+.seg{
+  display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;padding:4px;
+  background:var(--bg);border:1px solid var(--line-soft);border-radius:14px;
+}
+.seg button{
+  flex:1 1 0;min-width:0;
+  border:none;background:transparent;cursor:pointer;
+  font-family:inherit;font-size:.76rem;font-weight:400;letter-spacing:0;
+  color:var(--muted);padding:10px 4px;border-radius:11px;
+  transition:all .3s ease-in-out;
+}
+.seg button:hover{color:var(--slate)}
+.seg button.on{background:var(--surface);color:var(--slate);box-shadow:var(--shadow-sm)}
+
+.frow{display:flex;align-items:center;gap:10px;margin-top:14px}
+.flab{font-size:.82rem;color:var(--muted);flex:none;letter-spacing:.02em}
+.funit{font-size:.8rem;color:var(--faint);flex:none}
+.field.mini{
+  width:72px;flex:none;margin-top:0;min-height:0;
+  padding:10px 12px;text-align:center;border-radius:12px;
+  font-size:.9rem;
+}
+.field.grow{flex:1;margin-top:0;min-height:0;padding:11px 16px;border-radius:12px}
+.frow.hide{display:none}
+.appear{animation:fadeIn .3s var(--ease)}
+
+/* 勾选 */
+.chk{
+  display:flex;align-items:center;gap:10px;margin-top:16px;
+  font-size:.82rem;color:var(--muted);cursor:pointer;letter-spacing:.02em;
+  padding:4px 0;
+}
+.chk.hide{display:none}
+.chk input{
+  width:18px;height:18px;flex:none;margin:0;
+  accent-color:var(--slate);cursor:pointer;
+}
+.hint.preview{color:rgba(61,74,92,.45)}
+
+/* 识别结果勾选 */
+.cand{display:flex;gap:11px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line-soft)}
+.cand:last-child{border-bottom:none}
+.cand input{
+  width:18px;height:18px;flex:none;margin:3px 0 0;
+  accent-color:var(--slate);cursor:pointer;
+}
+.cand .cl{flex:1;min-width:0;font-size:.85rem;color:var(--slate);line-height:1.7;word-break:break-word}
+.cand .cl .from{display:block;font-size:.72rem;color:rgba(61,74,92,.42);margin-top:3px}
+.cand .cl .dup{color:var(--blush)}
+.cand.off .cl{color:var(--faint)}
+.cand-head{display:flex;align-items:center;justify-content:space-between;margin-top:20px;gap:12px}
+
+.rule{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line-soft)}
+.rule:last-child{border-bottom:none}
+.rule .rg{flex:none;min-width:76px}
+.rule .rg .k{display:block;font-size:.78rem;color:var(--slate)}
+.rule .rg .t{display:block;font-size:.7rem;color:var(--faint);letter-spacing:.02em}
+.rule .tx{flex:1;font-size:.86rem;color:var(--muted);word-break:break-word}
+.rule .del{
+  width:32px;height:32px;flex:none;border-radius:10px;border:none;background:transparent;
+  color:var(--faint);cursor:pointer;display:flex;align-items:center;justify-content:center;
+  transition:all .3s ease-in-out;
+}
+.rule .del svg{width:15px;height:15px}
+.rule .del:hover{background:rgba(212,165,165,.16);color:#7d4f4f}
+
+/* 规则来源标注 */
+.src{
+  font-style:normal;font-size:.7rem;color:rgba(61,74,92,.32);
+  margin-left:10px;flex:none;letter-spacing:.02em;
+}
+
+/* ---------- 提示 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:calc(108px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);z-index:150;opacity:0;pointer-events:none;
+  background:var(--surface);color:var(--slate);
+  font-size:.82rem;font-weight:300;
+  padding:12px 22px;border-radius:var(--r);
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:opacity .35s ease-in-out, transform .35s ease-in-out;
+  max-width:84vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+
+/* ====== 细节修订 ====== */
+html,body{overflow-x:hidden;max-width:100%}
+body{touch-action:manipulation}
+.pat-block{margin-top:20px}
+.counter{margin-top:16px}
+
+/* 设置项开关 */
+.row-set{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line-soft)}
+.row-set:last-child{border-bottom:none;padding-bottom:2px}
+.row-set .txt{flex:1;min-width:0}
+.row-set .txt .t{font-size:.9rem;color:var(--slate)}
+.row-set .txt .s{font-size:.75rem;color:var(--faint);margin-top:4px;line-height:1.75}
+.switch{position:relative;width:46px;height:26px;flex:none;display:block;cursor:pointer}
+.switch input{position:absolute;opacity:0;width:0;height:0}
+.switch span{position:absolute;inset:0;border-radius:999px;background:rgba(61,74,92,.13);transition:background .3s ease-in-out}
+.switch span::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(61,74,92,.22);transition:transform .3s ease-in-out}
+.switch input:checked + span{background:var(--slate)}
+.switch input:checked + span::after{transform:translateX(20px)}
+
+.cand .cand-edit input.field{width:auto;height:auto;margin:0;flex:none}
+.cand .cand-edit .field.mini{width:58px}
+.cand .cand-edit .field.grow{flex:1;min-width:110px;width:auto}
+.proj{touch-action:pan-y}
+.cand-tip{font-size:.74rem;color:var(--faint);margin:6px 0 2px;line-height:1.7}
+/* 候选条目编辑 */
+.cand .editbtn{
+  flex:none;align-self:flex-start;margin-top:1px;
+  border:none;background:none;color:var(--muted);font-family:inherit;
+  font-size:.74rem;padding:4px 6px;border-radius:8px;cursor:pointer;
+  transition:background .3s ease-in-out,color .3s ease-in-out;
+}
+.cand .editbtn:hover{background:rgba(61,74,92,.05);color:var(--slate)}
+.cand-edit{margin-top:10px;display:flex;flex-direction:column;gap:9px;width:100%}
+.cand-edit .row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.cand-edit .field.mini{width:58px;flex:none;text-align:center}
+.cand-edit .field.grow{flex:1;min-width:110px}
+.cand-edit .flab,.cand-edit .funit{font-size:.75rem;color:var(--faint)}
+.cand-edit .btn.small{padding:7px 16px}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;
+    transition-duration:.001ms!important}
+}
+</style>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ===== 视图：项目列表 ===== -->
+  <section class="page active" id="page-projects">
+    <header class="topbar">
+      <span class="brand">钩织记录</span>
+      <button class="link-btn" id="btnAllHistory">记录</button>
+      <button class="link-btn" id="btnSettings">设置</button>
+    </header>
+
+    <div class="hero">
+      <h1>一件一件<br>慢慢钩</h1>
+      <p>记下每一行，也记下该钩的花样</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b id="statCount">0</b><span>个项目</span></div>
+      <div class="stat"><b id="statRows">0</b><span>累计行数</span></div>
+    </div>
+
+    <div class="list" id="projectList"></div>
+
+    <button class="add-btn" id="btnAdd">新建钩织项目</button>
+  </section>
+
+  <!-- ===== 视图：项目详情 ===== -->
+  <section class="page" id="page-detail">
+    <header class="topbar">
+      <button class="btn small" id="btnBack">返回</button>
+      <span class="page-title" id="detailName">项目</span>
+      <button class="btn small primary" id="btnSave">保存</button>
+    </header>
+
+    <div class="block pat-block">
+      <div class="block-head">
+        <span class="block-title">当前花样</span>
+        <button class="link-btn" id="btnPatternEdit">设置规律</button>
+      </div>
+      <div class="pat-row"><span>正在钩第 <b id="patRow">1</b> 行</span></div>
+      <div class="pat-main" id="patMain"></div>
+    </div>
+
+    <div class="counter">
+      <span class="cap">当前行数</span>
+      <div class="dial">
+        <div class="num" id="rowNum">1</div>
+        <span class="unit">行</span>
+      </div>
+      <div class="ctrl">
+        <button class="round" id="btnMinus" aria-label="减少一行">−</button>
+        <button class="round primary" id="btnPlus" aria-label="增加一行">＋</button>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><span class="block-title">行数备注</span></div>
+      <textarea class="field" id="noteInput" placeholder="记一句这一行的情况，比如针数、花样、换了什么颜色。"></textarea>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><span class="block-title">历史记录</span></div>
+      <div class="hist" id="historyList"></div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：全部记录 ===== -->
+  <section class="page" id="page-history">
+    <header class="topbar">
+      <button class="btn small" id="btnHistBack">返回</button>
+      <span class="page-title">全部记录</span>
+      <span class="spacer"></span>
+    </header>
+    <div class="block" style="margin-top:20px">
+      <div class="block-head"><span class="block-title">所有编织足迹</span></div>
+      <div class="hist" id="allHistoryList"></div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：花样规律 ===== -->
+  <section class="page" id="page-pattern">
+    <header class="topbar">
+      <button class="btn small" id="btnPatBack">返回</button>
+      <span class="page-title">花样规律</span>
+      <button class="btn small primary" id="btnPatDone">完成</button>
+    </header>
+
+    <div class="block" style="margin-top:20px">
+      <div class="block-head"><span class="block-title">添加规律</span></div>
+
+      <div class="seg" id="ruleType">
+        <button class="on" data-type="range">连续</button>
+        <button data-type="every">每隔</button>
+        <button data-type="single">单行</button>
+        <button data-type="odd">单数</button>
+        <button data-type="even">双数</button>
+      </div>
+
+      <div class="frow" id="rowStart">
+        <span class="flab" id="labStart">从第</span>
+        <input class="field mini" id="fStart" type="number" min="1" inputmode="numeric" placeholder="1">
+        <span class="funit">行</span>
+      </div>
+
+      <div class="frow" id="rowEnd">
+        <span class="flab">到第</span>
+        <input class="field mini" id="fEnd" type="number" min="1" inputmode="numeric" placeholder="8">
+        <span class="funit">行</span>
+      </div>
+
+      <div class="frow hide" id="rowEvery">
+        <span class="flab">每隔</span>
+        <input class="field mini" id="fEvery" type="number" min="1" inputmode="numeric" placeholder="4">
+        <span class="funit">行一次</span>
+      </div>
+
+      <label class="chk hide" id="rowInclude">
+        <input type="checkbox" id="fInclude">
+        <span id="fIncludeText">包含起始行本身</span>
+      </label>
+
+      <div class="frow">
+        <span class="flab">花样</span>
+        <input class="field grow" id="fText" type="text" maxlength="24" placeholder="例如：小麻花、加一针">
+      </div>
+
+      <p class="hint" id="formTip" style="margin-top:12px">第 1 到 8 行，每一行都钩这个花样。</p>
+      <p class="hint preview" id="formPreview" style="margin-top:6px"></p>
+
+      <button class="btn primary" id="btnRuleAdd" style="width:100%;margin-top:14px">添加这条规律</button>
+
+      <button class="link-btn" id="btnTogglePaste" style="margin-top:12px">或者粘贴一句人话，自动识别</button>
+      <div id="pasteWrap" style="display:none">
+        <textarea class="field" id="patternInput" placeholder="每 4 行 加一针&#10;第 12 行 换线&#10;1-20 平针&#10;单数行：上挑、下针、上挑"></textarea>
+        <button class="btn" id="btnPatternAdd" style="width:100%;margin-top:10px">识别这段文字</button>
+        <p class="hint" style="margin-top:10px">一行一条，可以整段图解粘贴。中文数字、前后顺序、标点都能认；名词解释会单独列出。</p>
+        <div id="parseResult"></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><span class="block-title">已设置的规律</span></div>
+      <div id="ruleList"></div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><span class="block-title">花样说明</span></div>
+      <p class="hint" style="margin-top:12px">给花样起个名，写清怎么织；用到时会显示在提示下面。</p>
+      <div class="frow">
+        <input class="field grow" id="defName" type="text" maxlength="12" placeholder="名称，如：小麻花">
+        <span class="funit">：</span>
+      </div>
+      <div class="frow">
+        <input class="field grow" id="defDesc" type="text" maxlength="40" placeholder="做法，如：挑2放前">
+        <button class="btn small" id="btnDefAdd" style="flex:none">添加</button>
+      </div>
+      <div id="defList"></div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：设置 ===== -->
+  <section class="page" id="page-settings">
+    <header class="topbar">
+      <button class="btn small" id="btnSetBack">返回</button>
+      <span class="page-title">设置</span>
+      <span class="spacer"></span>
+    </header>
+
+    <div class="block" style="margin-top:20px">
+      <div class="row-set">
+        <div class="txt">
+          <div class="t">计数时常亮</div>
+          <div class="s">在计数页让屏幕不自动熄灭，边织边看不用反复点亮。</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="setAwake"><span></span></label>
+      </div>
+      <div class="row-set">
+        <div class="txt">
+          <div class="t">锁屏显示计数器</div>
+          <div class="s">借用系统的媒体控件，在通知栏或锁屏显示「第几行 + 当前花样」，用上面的上一个/下一个按钮加减行数。</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="setLock"><span></span></label>
+      </div>
+    </div>
+
+    <p class="hint" style="margin-top:18px">常亮需要浏览器支持，个别机型无效。锁屏功能依赖系统媒体控件，安卓 Chrome 系比较稳，iOS 基本不会显示。</p>
+  </section>
+
+</div>
+
+<nav class="tabbar">
+  <button class="tab active" id="tabProjects">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5h16M4 12h16M4 17.5h9"/></svg>
+    <span>项目列表</span>
+  </button>
+  <button class="tab" id="tabDetail">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg>
+    <span>当前项目</span>
+  </button>
+</nav>
+
+<!-- 新建 / 编辑项目 -->
+<div class="mask" id="maskEdit">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="editTitle">
+    <h2 id="editTitle">新建钩织项目</h2>
+    <p class="sub">给它一个名字</p>
+
+    <label class="field-label" for="nameInput">项目名称</label>
+    <input class="field one" id="nameInput" type="text" maxlength="20" placeholder="例如：围巾、宝宝鞋">
+
+    <span class="field-label">图标</span>
+    <div class="icon-pick" id="iconPick"></div>
+
+    <div class="sheet-actions">
+      <button class="btn" id="btnEditCancel">取消</button>
+      <button class="btn primary" id="btnEditSave">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 删除确认 -->
+<div class="mask" id="maskConfirm">
+  <div class="sheet" role="dialog" aria-modal="true">
+    <h2 id="confirmTitle">删除项目</h2>
+    <p class="confirm-text" id="confirmText">删除后无法恢复，确定吗？</p>
+    <div class="sheet-actions">
+      <button class="btn" id="btnConfirmNo">取消</button>
+      <button class="btn primary" id="btnConfirmYes">删除</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============ 线条图标 ============ */
+var ICONS = {
+  heart:'<path d="M12 19.6c-3.9-2.5-6.6-4.9-6.6-7.9a3.4 3.4 0 0 1 6.6-1.1 3.4 3.4 0 0 1 6.6 1.1c0 3-2.7 5.4-6.6 7.9z"/>',
+  flower:'<circle cx="12" cy="6.8" r="2.8"/><circle cx="16.9" cy="10.4" r="2.8"/><circle cx="15" cy="16" r="2.8"/><circle cx="9" cy="16" r="2.8"/><circle cx="7.1" cy="10.4" r="2.8"/>',
+  yarn:'<circle cx="12" cy="12" r="8"/><path d="M5.9 8.3c4 1.9 7.2 5.4 9.3 10.4M18.1 8.3c-4 1.9-7.2 5.4-9.3 10.4"/>',
+  bear:'<circle cx="7.4" cy="7" r="2.3"/><circle cx="16.6" cy="7" r="2.3"/><circle cx="12" cy="13.2" r="6.6"/><path d="M10.2 12.4v.1M13.8 12.4v.1M10.6 15.6c.9.7 1.9.7 2.8 0"/>',
+  star:'<path d="M12 4.2l2.3 5.5 6 .5-4.5 3.9 1.4 5.9L12 16.8 6.8 20l1.4-5.9-4.5-3.9 6-.5z"/>',
+  bow:'<path d="M11.4 12.2L5 7.8c-.8-.5-1.8 0-1.8 1v6.4c0 1 1 1.5 1.8 1l6.4-4.4z"/><path d="M12.6 12.2L19 7.8c.8-.5 1.8 0 1.8 1v6.4c0 1-1 1.5-1.8 1l-6.4-4.4z"/><circle cx="12" cy="12" r="1.8"/>'
+};
+var ICON_KEYS = ['heart','flower','yarn','bear','star','bow'];
+function svgIcon(key){
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[key] || ICONS.heart) + '</svg>';
+}
+var PEN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h3.6L19 8.6 15.4 5 4 16.4z"/><path d="M13.8 6.6L17.4 10.2"/></svg>';
+var TRASH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.9h5V7M7 7l.9 12.1h8.2L17 7"/></svg>';
+var CLOSE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+
+/* ============ 状态 ============ */
+var STORE_KEY = 'crochetProjects';
+var state = {
+  projects: [], currentId: null, row: 1,
+  editingId: null, icon: 'heart', pendingDelete: null, rulesId: null,
+  ruleType: 'range', candidates: [],
+  settings: { awake: false, lock: false }
+};
+
+/* ============ 常亮 & 锁屏计数 ============ */
+var SET_KEY = 'crochetSettings';
+var awakeLock = null, lockAudio = null;
+var SILENT_SRC = 'data:audio/wav;base64,UklGRoQJAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YWAJAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIA=';
+
+function loadSettings(){
+  var o = {};
+  try { o = JSON.parse(localStorage.getItem(SET_KEY) || '{}'); } catch(e){}
+  state.settings = { awake: !!o.awake, lock: !!o.lock };
+}
+function saveSettings(){
+  try { localStorage.setItem(SET_KEY, JSON.stringify(state.settings)); } catch(e){}
+}
+
+function requestAwake(){
+  if (!('wakeLock' in navigator)) return;
+  if (awakeLock) return;
+  try {
+    navigator.wakeLock.request('screen').then(function(l){
+      awakeLock = l;
+      l.addEventListener('release', function(){ awakeLock = null; });
+    }).catch(function(){
+      toast('这台手机不支持常亮，先保持手动点亮吧');
+      state.settings.awake = false; saveSettings();
+      if ($('setAwake')) $('setAwake').checked = false;
+    });
+  } catch(e){}
+}
+function releaseAwake(){
+  if (awakeLock){ try { awakeLock.release(); } catch(e){} awakeLock = null; }
+}
+function syncAwake(){
+  var onDetail = $('page-detail').classList.contains('active');
+  if (state.settings.awake && onDetail && document.visibilityState === 'visible') requestAwake();
+  else releaseAwake();
+}
+document.addEventListener('visibilitychange', function(){
+  if (document.visibilityState === 'visible') syncAwake();
+  else releaseAwake();
+});
+
+function mediaText(){
+  var p = currentProject();
+  if (!p) return { title: '钩织记录', sub: '还没有选择项目' };
+  var hits = rulesForRow(p, state.row);
+  return {
+    title: '第 ' + state.row + ' 行',
+    sub: hits.length ? hits.map(function(h){ return h.text; }).join(' · ') : '这一行没有指定花样'
+  };
+}
+function updateMedia(){
+  if (!('mediaSession' in navigator)) return;
+  var t = mediaText();
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: t.title, artist: t.sub, album: '钩织记录'
+    });
+  } catch(e){}
+  try {
+    navigator.mediaSession.setActionHandler('previoustrack', function(){ bumpRow(-1); });
+    navigator.mediaSession.setActionHandler('nexttrack', function(){ bumpRow(1); });
+  } catch(e){}
+}
+function startLockMode(){
+  if (!('mediaSession' in navigator)){ toast('这台手机的浏览器不支持锁屏控件'); return false; }
+  if (!lockAudio){
+    lockAudio = new Audio(SILENT_SRC);
+    lockAudio.loop = true;
+    lockAudio.volume = 0;
+  }
+  var pr = lockAudio.play();
+  if (pr && pr.catch) pr.catch(function(){});
+  updateMedia();
+  return true;
+}
+function stopLockMode(){
+  if (lockAudio){ try { lockAudio.pause(); } catch(e){} }
+  if ('mediaSession' in navigator){
+    try { navigator.mediaSession.metadata = null; } catch(e){}
+  }
+}
+
+function load(){
+  try {
+    var arr = JSON.parse(localStorage.getItem(STORE_KEY) || '[]');
+    if (!Array.isArray(arr)) arr = [];
+    arr.forEach(function(p){
+      if (!p.history) p.history = [];
+      if (!p.currentRow) p.currentRow = 1;
+      if (!p.icon || !ICONS[p.icon]) p.icon = 'heart';
+      if (!Array.isArray(p.rules)) p.rules = [];
+      if (!Array.isArray(p.defs)) p.defs = [];
+    });
+    return arr;
+  } catch(e){ return []; }
+}
+function save(){
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(state.projects)); } catch(e){}
+}
+function $(id){ return document.getElementById(id); }
+function esc(t){
+  return String(t == null ? '' : t)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+var toastTimer = null;
+function toast(msg){
+  var el = $('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 1900);
+}
+function fmtTime(ts){
+  var d = new Date(ts);
+  var p = function(n){ return n < 10 ? '0' + n : '' + n; };
+  return (d.getMonth() + 1) + '月' + d.getDate() + '日 ' + p(d.getHours()) + ':' + p(d.getMinutes());
+}
+
+/* ============ 花样规则引擎 ============
+   {type:'range',  from, to, text}
+   {type:'every',  every, from, to(0=不封顶), text}
+   {type:'single', row, text}
+   ========================================= */
+var CN_DIGIT = {'零':0,'〇':0,'一':1,'二':2,'两':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9,'十':10,'百':100};
+function cnVal(w){
+  var total = 0, num = 0;
+  for (var i = 0; i < w.length; i++){
+    var c = w[i];
+    if (c === '百'){ total += (num || 1) * 100; num = 0; }
+    else if (c === '十'){ total += (num || 1) * 10; num = 0; }
+    else if (CN_DIGIT[c] != null){ num = CN_DIGIT[c]; }
+  }
+  return total + num;
+}
+
+/* 把「第四行」「第十二行」里的中文数字换成阿拉伯数字，并统一标点 */
+function normalizeRule(raw){
+  var s = String(raw);
+  s = s.replace(/([零〇一二两三四五六七八九十百]+)\s*(?=行)/g, function(m){ return cnVal(m) + ' '; });
+  s = s.replace(/第\s*([零〇一二两三四五六七八九十百]+)/g, function(m, p){ return '第' + cnVal(p); });
+  s = s.replace(/[，,。、；;：:（）()【】\[\]“”"'’]/g, ' ');
+  s = s.replace(/\s+/g, ' ').trim();
+  return s;
+}
+
+/* 顺序无关的识别：先捞出「每隔 N 行 / N 行扭一次」，再捞「A-B」或「第 X 行起」，
+   剩下的就是花样文字；带冒号又没有任何行号的，当成名词解释。 */
+function splitColon(line){
+  var i = line.search(/[：:]/);
+  if (i < 0) return { left: line, right: '' };
+  return { left: line.slice(0, i), right: line.slice(i + 1) };
+}
+
+function parseSegment(raw){
+  var line = String(raw).trim();
+  if (!line) return null;
+
+  var parts = splitColon(line);
+  var head = parts.left.trim();
+  var tail = parts.right.trim();
+
+  /* 1. 单数行 / 双数行 */
+  var parity = /单数行|奇数行/.test(line) ? 'odd' : (/双数行|偶数行/.test(line) ? 'even' : null);
+  if (parity){
+    var label = head
+      .replace(/[（(]\s*(单数行|双数行|奇数行|偶数行)\s*[）)]/g, '')
+      .replace(/单数行|双数行|奇数行|偶数行/g, '')
+      .trim();
+    var txt = (label && tail) ? (label + '：' + tail) : (label || tail);
+    if (!txt) return null;
+    return { rule: { type: parity, text: txt } };
+  }
+
+  /* 2. 周期性 */
+  var s = normalizeRule(line);
+  var every = 0, from = 0, to = 0, rest = s, m;
+
+  m = rest.match(/(?:每隔|每)\s*(\d+)\s*行/);
+  if (m){ every = +m[1]; rest = rest.replace(m[0], ' '); }
+  if (!every){
+    m = rest.match(/(\d+)\s*行\s*(?:扭|绞|织|钩|重复|加|减|换|收)?\s*(?:一次|一扭|1次|一遍)/);
+    if (m){ every = +m[1]; rest = rest.replace(m[0], ' '); }
+  }
+
+  /* 3. 区间 / 起点 / 单行 */
+  m = rest.match(/(?:第)?\s*(\d+)\s*(?:行)?\s*[-~—－到至]\s*(?:第)?\s*(\d+)/);
+  if (m){
+    from = +m[1]; to = +m[2]; rest = rest.replace(m[0], ' ');
+  } else if (every){
+    m = rest.match(/(?:从|自|由)?\s*第?\s*(\d+)\s*行\s*(?:起|开始|以后|之后|后)/);
+    if (m){ from = +m[1]; rest = rest.replace(m[0], ' '); }
+  } else {
+    m = rest.match(/(?:从|自|由)?\s*第?\s*(\d+)\s*行\s*(?:起|开始|以后|之后|后|的)/);
+    if (m){ from = +m[1]; rest = rest.replace(m[0], ' '); }
+    else {
+      m = rest.match(/第\s*(\d+)\s*行/);
+      if (m){ from = +m[1]; rest = rest.replace(m[0], ' '); }
+    }
+  }
+
+  var text = rest.replace(/\s+/g, ' ').trim();
+  text = text.replace(/(?:^|\s)(第|行|从|自|由|起|开始|以后|之后|一次|一遍|一扭|1次|每隔|每)(?=\s|$)/g, ' ');
+  text = text.replace(/\s+/g, ' ').trim();
+
+  if (every){
+    if (!from) from = every;
+    if (to && to < from) to = 0;
+    return { rule: { type:'every', every:every, from:from, to:to, text:text || ('每 ' + every + ' 行'), include:true } };
+  }
+  if (from && to) return { rule: { type:'range', from:Math.min(from,to), to:Math.max(from,to), text:text || '按图解' } };
+  if (from) return { rule: { type:'single', row:from, text:text || '按图解' } };
+
+  /* 4. 名词解释 */
+  if (head && tail) return { def: { name: head, desc: tail } };
+  return null;
+}
+
+/* 按行 + 按逗号切句，括号里的逗号不切 */
+function splitClauses(line){
+  var out = [], depth = 0, cur = '';
+  for (var i = 0; i < line.length; i++){
+    var ch = line[i];
+    if (ch === '（' || ch === '(') depth++;
+    if (ch === '）' || ch === ')') depth = Math.max(0, depth - 1);
+    if (depth === 0 && (ch === '，' || ch === ',' || ch === '；' || ch === ';')){
+      out.push(cur); cur = ''; continue;
+    }
+    cur += ch;
+  }
+  if (cur.trim()) out.push(cur);
+  return out;
+}
+
+function parseBlock(text){
+  var rules = [], defs = [];
+  String(text).split(/\r?\n/).forEach(function(line){
+    splitClauses(line).forEach(function(cl){
+      var r = parseSegment(cl);
+      if (!r) return;
+      if (r.rule) rules.push(r.rule);
+      if (r.def) defs.push(r.def);
+    });
+  });
+  return { rules: rules, defs: defs };
+}
+
+function parseRuleLine(raw){
+  var r = parseSegment(raw);
+  return r && r.rule ? r.rule : null;
+}
+
+/* 返回 [{text, src}]，src 是这条规矩的来源说明，方便核对 */
+function everyHit(r, n){
+  if (n < r.from) return false;
+  if (r.to && n > r.to) return false;
+  if (r.include === false) return n > r.from && (n - r.from) % r.every === 0; // 起始行本行不钩，往后每隔 every 行钩一次
+  return (n - r.from) % r.every === 0;                              // 含起始行：第 from 行就钩一次
+}
+
+function rulesForRow(p, n){
+  var out = [];
+  ((p && p.rules) || []).forEach(function(r){
+    var hit = false;
+    if (r.type === 'range') hit = (n >= r.from && n <= r.to);
+    else if (r.type === 'single') hit = (n === r.row);
+    else if (r.type === 'every') hit = everyHit(r, n);
+    else if (r.type === 'odd') hit = (n % 2 === 1);
+    else if (r.type === 'even') hit = (n % 2 === 0);
+    if (hit && r.text) out.push({ text: r.text, src: srcLabel(r), def: defFor(p, r.text) });
+  });
+  return out;
+}
+
+/* 花样文字 → 名词解释（完全一致或包含直接采用；只有一条前缀命中时也采用） */
+function defFor(p, text){
+  var t = String(text || '').trim();
+  if (!t) return null;
+  var exact = null, prefix = [];
+  ((p && p.defs) || []).forEach(function(d){
+    if (t === d.name || t.indexOf(d.name) >= 0){ if (!exact) exact = d; }
+    else if (d.name.indexOf(t) === 0) prefix.push(d);
+  });
+  if (exact) return exact;
+  return prefix.length === 1 ? prefix[0] : null;
+}
+
+function srcLabel(r){
+  if (r.type === 'range') return '第 ' + r.from + '–' + r.to + ' 行';
+  if (r.type === 'single') return '第 ' + r.row + ' 行';
+  if (r.type === 'odd') return '单数行';
+  if (r.type === 'even') return '双数行';
+  return '第 ' + r.from + ' 行起 · 每 ' + r.every + ' 行' + (r.to ? ' · 至 ' + r.to : '') +
+    (r.include === false ? ' · 不含本行' : '');
+}
+
+function ruleLabel(r){
+  if (r.type === 'range') return { k: r.from + '–' + r.to + ' 行', t: '连续' };
+  if (r.type === 'single') return { k: '第 ' + r.row + ' 行', t: '单行' };
+  if (r.type === 'odd') return { k: '单数行', t: '1、3、5…' };
+  if (r.type === 'even') return { k: '双数行', t: '2、4、6…' };
+  return { k: '每 ' + r.every + ' 行', t: '第 ' + r.from + ' 行起' + (r.include === false ? ' · 不含本行' : '') + (r.to ? ' · 至 ' + r.to : '') };
+}
+
+/* ============ 视图切换 ============ */
+function showPage(id){
+  ['page-projects','page-detail','page-history','page-pattern','page-settings'].forEach(function(pid){
+    $(pid).classList.toggle('active', pid === id);
+  });
+  $('tabProjects').classList.toggle('active', id === 'page-projects');
+  $('tabDetail').classList.toggle('active', id === 'page-detail');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  syncAwake();
+  if (id === 'page-detail') updateMedia();
+}
+
+/* ============ 列表 ============ */
+function renderStats(){
+  var rows = state.projects.reduce(function(a, p){ return a + (p.currentRow || 1); }, 0);
+  $('statCount').textContent = state.projects.length;
+  $('statRows').textContent = rows;
+}
+
+function renderProjects(){
+  var box = $('projectList');
+  if (!state.projects.length){
+    box.innerHTML =
+      '<div class="empty">' +
+        '<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M6 9.5c3.6 1.7 6.4 4.7 8.2 8.8M17.8 9.2c-3.4 1.8-6.2 4.8-8 8.8"/></svg></div>' +
+        '<p>还没有项目<br>从下面开始第一件作品</p>' +
+      '</div>';
+    renderStats();
+    return;
+  }
+
+  box.innerHTML = state.projects.map(function(p){
+    var hist = (p.history || []).length;
+    return '' +
+    '<div class="item" data-id="' + esc(p.id) + '">' +
+      '<div class="swipe-actions">' +
+        '<button class="act rename" data-act="rename"><span aria-hidden="true">' + PEN + '</span><span>重命名</span></button>' +
+        '<button class="act del" data-act="del"><span aria-hidden="true">' + TRASH + '</span><span>删除</span></button>' +
+      '</div>' +
+      '<div class="card proj">' +
+        '<div class="p-ico">' + svgIcon(p.icon) + '</div>' +
+        '<div class="p-main">' +
+          '<div class="p-name">' + esc(p.name) + '</div>' +
+          '<div class="p-meta"><span>第 ' + (p.currentRow || 1) + ' 行</span>' +
+            '<i></i><span>' + (hist ? hist + ' 条记录' : '尚未记录') + '</span></div>' +
+        '</div>' +
+        '<button class="p-edit" data-act="edit" aria-label="编辑项目">' + PEN + '</button>' +
+      '</div>' +
+    '</div>';
+  }).join('');
+
+  renderStats();
+  bindSwipe();
+}
+
+/* ============ 滑动操作 ============ */
+var swipe = { el:null, startX:0, startY:0, baseX:0, dx:0, active:false, moved:false };
+
+function closeSwipe(exclude){
+  document.querySelectorAll('.item.opened').forEach(function(it){
+    if (it !== exclude) it.classList.remove('opened');
+  });
+}
+
+function bindSwipe(){
+  document.querySelectorAll('.item').forEach(function(item){
+    var card = item.querySelector('.card');
+    item.classList.remove('opened');
+
+    card.addEventListener('pointerdown', function(e){
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      if (e.target.closest('.p-edit')) return;
+      swipe.el = item;
+      swipe.startX = e.clientX;
+      swipe.startY = e.clientY;
+      swipe.baseX = item.classList.contains('opened') ? -140 : 0;
+      swipe.dx = 0;
+      swipe.active = true;
+      swipe.moved = false;
+      card.classList.add('dragging');
+    });
+
+    card.addEventListener('pointermove', function(e){
+      if (!swipe.active || swipe.el !== item) return;
+      var dx = e.clientX - swipe.startX;
+      var dy = e.clientY - swipe.startY;
+      if (!swipe.moved && Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)){
+        swipe.moved = true;
+        try { card.setPointerCapture(e.pointerId); } catch(err){}
+      }
+      if (!swipe.moved) return;
+      var x = swipe.baseX + dx;
+      if (x > 0) x = 0;
+      if (x < -160) x = -160;
+      card.style.transform = 'translateX(' + x + 'px)';
+      swipe.dx = x;
+    });
+
+    function finish(){
+      if (!swipe.active || swipe.el !== item) return;
+      swipe.active = false;
+      card.classList.remove('dragging');
+      card.style.transform = '';
+      if (swipe.moved){
+        if (swipe.dx < -56){ closeSwipe(item); item.classList.add('opened'); }
+        else item.classList.remove('opened');
+      }
+    }
+    card.addEventListener('pointerup', finish);
+    card.addEventListener('pointercancel', finish);
+
+    item.querySelector('.swipe-actions').addEventListener('click', function(e){
+      var btn = e.target.closest('[data-act]');
+      if (!btn) return;
+      var act = btn.getAttribute('data-act');
+      var id = item.getAttribute('data-id');
+      item.classList.remove('opened');
+      if (act === 'rename') openEdit(id);
+      if (act === 'del') askDelete(id);
+    });
+
+    card.addEventListener('click', function(e){
+      if (swipe.moved){ swipe.moved = false; return; }
+      var actBtn = e.target.closest('[data-act]');
+      if (actBtn){
+        e.stopPropagation();
+        var act = actBtn.getAttribute('data-act');
+        var id = item.getAttribute('data-id');
+        item.classList.remove('opened');
+        if (act === 'edit' || act === 'rename') openEdit(id);
+        if (act === 'del') askDelete(id);
+        return;
+      }
+      if (item.classList.contains('opened')){ item.classList.remove('opened'); return; }
+      openDetail(item.getAttribute('data-id'));
+    });
+  });
+}
+
+document.addEventListener('click', function(e){
+  if (!e.target.closest('.item')) closeSwipe(null);
+});
+
+/* ============ 详情 ============ */
+function currentProject(){
+  return state.projects.find(function(x){ return x.id === state.currentId; }) || null;
+}
+
+function renderPattern(){
+  var p = currentProject();
+  if (!p) return;
+  $('patRow').textContent = state.row;
+
+  var main = $('patMain');
+  var rules = p.rules || [];
+
+  if (!rules.length){
+    main.innerHTML = '<span class="none">还没有设置花样规律。点右上角「设置规律」，写下第几行钩什么，之后每一行都会自动提示。</span>';
+    return;
+  }
+
+  var hits = rulesForRow(p, state.row);
+  if (hits.length){
+    main.innerHTML = '<div class="pat-list">' + hits.map(function(h){
+      return '<div class="line"><i></i><div class="body">' +
+          '<div class="t">' + esc(h.text) + '<em class="src">' + esc(h.src) + '</em></div>' +
+          (h.def ? '<span class="def">' + esc(h.def.desc) + '</span>' : '') +
+        '</div></div>';
+    }).join('') + '</div>';
+  } else {
+    main.innerHTML = '<span class="none">这一行没有指定花样，按图解继续钩就好。</span>';
+  }
+}
+
+function renderHistory(p){
+  var box = $('historyList');
+  var list = (p && p.history) ? p.history : [];
+  if (!list.length){
+    box.innerHTML = '<div class="empty-line">还没有记录。点右上角「保存」记下当前这一行。</div>';
+    return;
+  }
+  box.innerHTML = list.map(function(h){
+    var note = h.note && h.note !== '无备注' ? esc(h.note) : '';
+    return '<div class="hist-item">' +
+      '<div class="hist-head"><span class="r">第 ' + esc(h.row) + ' 行</span>' +
+        '<span class="time">' + esc(fmtTime(h.ts || Date.now())) + '</span></div>' +
+      (note ? '<div class="hist-note">' + note + '</div>' : '<div class="hist-note mute">无备注</div>') +
+    '</div>';
+  }).join('');
+}
+
+function openDetail(id){
+  var p = state.projects.find(function(x){ return x.id === id; });
+  if (!p) return;
+  state.currentId = id;
+  state.row = p.currentRow || 1;
+  $('detailName').textContent = p.name;
+  $('rowNum').textContent = state.row;
+  $('btnMinus').disabled = state.row <= 1;
+  $('noteInput').value = '';
+  renderHistory(p);
+  renderPattern();
+  showPage('page-detail');
+  updateMedia();
+}
+
+function bumpRow(delta){
+  var next = state.row + delta;
+  if (next < 1) return;
+  state.row = next;
+  var el = $('rowNum');
+  el.textContent = state.row;
+  el.classList.add('dim');
+  setTimeout(function(){ el.classList.remove('dim'); }, 160);
+  $('btnMinus').disabled = state.row <= 1;
+  renderPattern();
+  updateMedia();
+}
+
+function saveProgress(){
+  var p = currentProject();
+  if (!p){ toast('请先选择一个项目'); return; }
+  var note = $('noteInput').value.trim();
+  p.currentRow = state.row;
+  if (!p.history) p.history = [];
+  p.history.unshift({ row: state.row, note: note || '', ts: Date.now() });
+  if (p.history.length > 80) p.history = p.history.slice(0, 80);
+  save();
+  $('noteInput').value = '';
+  renderHistory(p);
+  renderProjects();
+
+  var btn = $('btnSave');
+  btn.classList.add('saved');
+  btn.textContent = '已保存';
+  setTimeout(function(){
+    btn.classList.remove('saved');
+    btn.textContent = '保存';
+  }, 1400);
+}
+
+/* ============ 新建 / 编辑 ============ */
+function buildIconPicker(){
+  $('iconPick').innerHTML = ICON_KEYS.map(function(k){
+    return '<button type="button" class="icon-opt" data-icon="' + k + '" aria-label="图标 ' + k + '">' + svgIcon(k) + '</button>';
+  }).join('');
+  $('iconPick').addEventListener('click', function(e){
+    var b = e.target.closest('.icon-opt');
+    if (!b) return;
+    state.icon = b.getAttribute('data-icon');
+    syncIconPicker();
+  });
+}
+function syncIconPicker(){
+  document.querySelectorAll('#iconPick .icon-opt').forEach(function(b){
+    b.classList.toggle('on', b.getAttribute('data-icon') === state.icon);
+  });
+}
+function openEdit(id){
+  state.editingId = id || null;
+  if (id){
+    var p = state.projects.find(function(x){ return x.id === id; });
+    if (!p) return;
+    $('editTitle').textContent = '编辑项目';
+    $('nameInput').value = p.name;
+    state.icon = p.icon;
+  } else {
+    $('editTitle').textContent = '新建钩织项目';
+    $('nameInput').value = '';
+    state.icon = 'heart';
+  }
+  syncIconPicker();
+  $('maskEdit').classList.add('show');
+  setTimeout(function(){ $('nameInput').focus(); }, 320);
+}
+function closeEdit(){
+  $('maskEdit').classList.remove('show');
+  state.editingId = null;
+}
+function submitEdit(){
+  var name = $('nameInput').value.trim();
+  if (!name){ toast('请填写项目名称'); $('nameInput').focus(); return; }
+  if (state.editingId){
+    var p = state.projects.find(function(x){ return x.id === state.editingId; });
+    if (p){ p.name = name; p.icon = state.icon; }
+  } else {
+    state.projects.push({
+      id: 'p' + Date.now().toString(36),
+      name: name, icon: state.icon, currentRow: 1,
+      createdAt: Date.now(), history: [], rules: [], defs: []
+    });
+  }
+  save();
+  renderProjects();
+  closeEdit();
+  toast(state.editingId ? '已更新' : '项目已创建');
+}
+
+/* ============ 删除 ============ */
+function askDelete(id){
+  var p = state.projects.find(function(x){ return x.id === id; });
+  if (!p) return;
+  state.pendingDelete = id;
+  $('confirmTitle').textContent = '删除「' + p.name + '」';
+  $('confirmText').textContent = '行数进度、花样规律和历史记录都会一起消失。';
+  $('maskConfirm').classList.add('show');
+}
+function doDelete(){
+  var id = state.pendingDelete;
+  state.pendingDelete = null;
+  $('maskConfirm').classList.remove('show');
+  if (!id) return;
+  state.projects = state.projects.filter(function(x){ return x.id !== id; });
+  save();
+  if (state.currentId === id){ state.currentId = null; showPage('page-projects'); }
+  renderProjects();
+  toast('已删除');
+}
+
+/* ============ 花样规律编辑 ============ */
+function openPatternEditor(){
+  var p = currentProject();
+  if (!p){ toast('请先选择一个项目'); return; }
+  state.rulesId = p.id;
+  $('patternInput').value = '';
+  $('fStart').value = '';
+  $('fEnd').value = '';
+  $('fEvery').value = '';
+  $('fText').value = '';
+  $('fInclude').checked = true;
+  $('fIncludeText').textContent = '包含起始行本身（起始行就要钩一次）';
+  $('pasteWrap').style.display = 'none';
+  $('btnTogglePaste').textContent = '或者粘贴一句人话，自动识别';
+  $('defName').value = '';
+  $('defDesc').value = '';
+  state.candidates = [];
+  $('parseResult').innerHTML = '';
+  setRuleType(state.ruleType);
+  renderRuleList();
+  renderDefList();
+  showPage('page-pattern');
+}
+
+function setRuleType(t){
+  state.ruleType = t;
+  document.querySelectorAll('#ruleType button').forEach(function(b){
+    b.classList.toggle('on', b.getAttribute('data-type') === t);
+  });
+  var hasStart = (t === 'range' || t === 'every' || t === 'single');
+  $('rowStart').classList.toggle('hide', !hasStart);
+  $('rowEnd').classList.toggle('hide', !(t === 'range' || t === 'every'));
+  $('rowEvery').classList.toggle('hide', t !== 'every');
+  $('rowInclude').classList.toggle('hide', t !== 'every');
+  $('labStart').textContent = (t === 'single') ? '第' : '从第';
+  $('rowEnd').querySelector('.flab').textContent = (t === 'every') ? '到第（可留空）' : '到第';
+  $('formTip').textContent =
+    t === 'range' ? '这个范围内的每一行都钩同一个花样。' :
+    t === 'every' ? '先定从第几行开始，再定每隔几行重复一次。' :
+    t === 'odd' ? '所有单数行（1、3、5…）都钩这个，比如边针。' :
+    t === 'even' ? '所有双数行（2、4、6…）都钩这个，比如边针。' :
+    '只在某一行钩，比如收针、换行。';
+  rulePreview();
+}
+
+/* 实时算出这条规律会落在哪几行 */
+function rulePreview(){
+  var el = $('formPreview');
+  var t = state.ruleType;
+  var a = parseInt($('fStart').value, 10);
+  var b = parseInt($('fEnd').value, 10);
+  var ev = parseInt($('fEvery').value, 10);
+
+  if (t === 'odd'){ el.textContent = '会出现在第 1、3、5、7、9 行 …'; return; }
+  if (t === 'even'){ el.textContent = '会出现在第 2、4、6、8、10 行 …'; return; }
+
+  if (t === 'single'){
+    el.textContent = a ? ('只出现在第 ' + a + ' 行') : '';
+    return;
+  }
+  if (!a){ el.textContent = ''; return; }
+
+  if (t === 'range'){
+    if (!b){ el.textContent = ''; return; }
+    var lo = Math.min(a, b), hi = Math.max(a, b);
+    el.textContent = '会出现在第 ' + lo + ' 到 ' + hi + ' 行，共 ' + (hi - lo + 1) + ' 行';
+    return;
+  }
+
+  if (!ev){ el.textContent = ''; return; }
+  var inc = $('fInclude').checked;
+  var rows = [], n = a, guard = 0;
+  while (rows.length < 5 && guard < 500){
+    var ok = inc ? ((n - a) % ev === 0) : ((n - a + 1) % ev === 0);
+    if (ok && (!b || n <= b)) rows.push(n);
+    if (b && n > b) break;
+    n++; guard++;
+  }
+  if (!rows.length){
+    el.textContent = '这个范围内落不到任何一行，检查一下数字';
+    return;
+  }
+  el.textContent = '会出现在第 ' + rows.join('、') + ' 行' + (rows.length >= 5 ? ' …' : '');
+}
+function renderRuleList(){
+  var p = state.projects.find(function(x){ return x.id === state.rulesId; });
+  var box = $('ruleList');
+  if (!p){ box.innerHTML = ''; return; }
+  var rules = p.rules || [];
+  if (!rules.length){
+    box.innerHTML = '<div class="empty-line">还没有规律。在上面按格式写一行，添加后会出现在这里。</div>';
+    return;
+  }
+  box.innerHTML = rules.map(function(r, i){
+    var l = ruleLabel(r);
+    return '<div class="rule">' +
+      '<div class="rg"><span class="k">' + esc(l.k) + '</span><span class="t">' + esc(l.t) + '</span></div>' +
+      '<div class="tx">' + esc(r.text) + '</div>' +
+      '<button class="del" data-i="' + i + '" aria-label="删除这条规律">' + CLOSE + '</button>' +
+    '</div>';
+  }).join('');
+}
+function startOf(r){
+  if (r.type === 'odd' || r.type === 'even') return 0;
+  return r.type === 'single' ? r.row : r.from;
+}
+function sortRules(p){
+  p.rules.sort(function(a, b){ return startOf(a) - startOf(b); });
+}
+
+/* 表单添加 */
+function addRuleFromForm(){
+  var p = state.projects.find(function(x){ return x.id === state.rulesId; });
+  if (!p) return;
+  var text = $('fText').value.trim();
+  if (!text){ toast('请填写花样内容'); $('fText').focus(); return; }
+
+  var r = null;
+  var a = parseInt($('fStart').value, 10);
+  var b = parseInt($('fEnd').value, 10);
+  var ev = parseInt($('fEvery').value, 10);
+
+  if (state.ruleType === 'range'){
+    if (!a || !b){ toast('请填写从第几行到第几行'); return; }
+    r = { type:'range', from:Math.min(a, b), to:Math.max(a, b), text:text };
+  } else if (state.ruleType === 'every'){
+    if (!a || !ev){ toast('请填写起始行和间隔'); return; }
+    r = { type:'every', every:ev, from:a, to:(b && b > a) ? b : 0, text:text, include:$('fInclude').checked };
+  } else if (state.ruleType === 'odd' || state.ruleType === 'even'){
+    r = { type:state.ruleType, text:text };
+  } else {
+    if (!a){ toast('请填写第几行'); return; }
+    r = { type:'single', row:a, text:text };
+  }
+
+  if (!Array.isArray(p.rules)) p.rules = [];
+  p.rules.push(r);
+  sortRules(p);
+  save();
+  $('fText').value = '';
+  renderRuleList();
+  renderPattern();
+  toast('已添加：' + srcLabel(r) + ' ' + r.text);
+}
+
+/* 粘贴文字批量添加 */
+function ruleKey(r){
+  return [r.type, r.from, r.to, r.every, r.row, r.include === false ? 0 : 1, r.text].join('|');
+}
+function pushUniqueRule(p, r){
+  if (!Array.isArray(p.rules)) p.rules = [];
+  var k = ruleKey(r);
+  var dup = (p.rules || []).some(function(x){ return ruleKey(x) === k; });
+  if (!dup){ p.rules.push(r); return true; }
+  return false;
+}
+function pushUniqueDef(p, d){
+  if (!Array.isArray(p.defs)) p.defs = [];
+  var dup = (p.defs || []).some(function(x){ return x.name === d.name; });
+  if (!dup){ p.defs.push(d); return true; }
+  return false;
+}
+
+function addRules(){
+  var p = state.projects.find(function(x){ return x.id === state.rulesId; });
+  if (!p) return;
+  var src = $('patternInput').value;
+  if (!src.trim()){ toast('先把图解粘进来'); return; }
+
+  var parsed = parseBlock(src);
+  var cands = [];
+
+  parsed.rules.forEach(function(r){
+    var dup = (p.rules || []).some(function(x){ return ruleKey(x) === ruleKey(r); });
+    cands.push({ kind:'rule', data:r, label:r.text, from:srcLabel(r), checked:!dup, dup:dup });
+  });
+  parsed.defs.forEach(function(d){
+    var dup = (p.defs || []).some(function(x){ return x.name === d.name; });
+    cands.push({ kind:'def', data:d, label:'「' + d.name + '」  ' + d.desc, from:'花样说明', checked:!dup, dup:dup });
+  });
+
+  if (!cands.length){
+    toast('这段没看懂，试试用上面的表单');
+    return;
+  }
+  state.candidates = cands;
+  renderCandidates();
+  $('parseResult').scrollIntoView({ behavior:'smooth', block:'nearest' });
+}
+
+function candTitle(c){
+  if (c.kind === 'def') return '「' + (c.data.name || '') + '」  ' + (c.data.desc || '');
+  var r = c.data;
+  return r.text || '（未填花样）';
+}
+function candSrc(c){
+  if (c.kind === 'def') return '花样说明';
+  var r = c.data;
+  if (r.type === 'odd') return '单数行';
+  if (r.type === 'even') return '双数行';
+  if (r.type === 'single') return '第 ' + r.row + ' 行';
+  if (r.type === 'range') return '第 ' + r.from + '–' + r.to + ' 行';
+  var inc = r.include === false ? '' : '（含起始行）';
+  return '第 ' + r.from + ' 行起，每 ' + r.every + ' 行一次' + inc;
+}
+function candEditor(c, i){
+  var d = c.data, rows = [];
+  if (c.kind === 'def'){
+    rows.push('<div class="row"><input class="field mini" style="width:96px" data-f="name" value="' + esc(d.name) + '" placeholder="名称">' +
+      '<input class="field grow" data-f="desc" value="' + esc(d.desc) + '" placeholder="做法，例：挑2放前"></div>');
+  } else {
+    if (d.type === 'single'){
+      rows.push('<div class="row"><span class="flab">第</span>' +
+        '<input class="field mini" type="number" inputmode="numeric" data-f="from" value="' + (d.row || 1) + '">' +
+        '<span class="funit">行</span></div>');
+    } else if (d.type === 'range'){
+      rows.push('<div class="row"><span class="flab">从第</span>' +
+        '<input class="field mini" type="number" inputmode="numeric" data-f="from" value="' + (d.from || 1) + '">' +
+        '<span class="funit">行 到第</span>' +
+        '<input class="field mini" type="number" inputmode="numeric" data-f="to" value="' + (d.to || '') + '">' +
+        '<span class="funit">行</span></div>');
+    } else if (d.type === 'every'){
+      rows.push('<div class="row"><span class="flab">从第</span>' +
+        '<input class="field mini" type="number" inputmode="numeric" data-f="from" value="' + (d.from || 1) + '">' +
+        '<span class="funit">行起 每</span>' +
+        '<input class="field mini" type="number" inputmode="numeric" data-f="every" value="' + (d.every || 1) + '">' +
+        '<span class="funit">行</span></div>');
+      rows.push('<div class="row"><label class="chk" style="margin:0"><input type="checkbox" data-f="include"' +
+        (d.include === false ? '' : ' checked') + '><span>含起始行</span></label>' +
+        '<span class="flab" style="margin-left:8px">到</span>' +
+        '<input class="field mini" type="number" inputmode="numeric" data-f="to" value="' + (d.to || '') + '" placeholder="不限">' +
+        '<span class="funit">行止</span></div>');
+    }
+    rows.push('<div class="row"><span class="flab">花样</span>' +
+      '<input class="field grow" data-f="text" value="' + esc(d.text) + '" placeholder="钩什么"></div>');
+  }
+  rows.push('<div class="row"><button class="btn small" data-done="' + i + '">完成</button></div>');
+  return '<div class="cand-edit">' + rows.join('') + '</div>';
+}
+function renderCandidates(){
+  var box = $('parseResult');
+  var cs = state.candidates || [];
+  if (!cs.length){ box.innerHTML = ''; return; }
+
+  var picked = cs.filter(function(c){ return c.checked; }).length;
+  box.innerHTML =
+    '<div class="cand-head"><span class="block-title">识别到 ' + cs.length + ' 条</span>' +
+      '<button class="link-btn" id="btnCandToggle">' + (picked === cs.length ? '全不选' : '全选') + '</button></div>' +
+    '<div class="cand-tip">不对的可以直接点「改」调，改完再勾。</div>' +
+    cs.map(function(c, i){
+      if (c.editing){
+        return '<div class="cand" data-row="' + i + '">' +
+          '<input type="checkbox" data-ci="' + i + '"' + (c.checked ? ' checked' : '') + '>' +
+          '<span class="cl">' + candEditor(c, i) + '</span></div>';
+      }
+      return '<div class="cand' + (c.checked ? '' : ' off') + '" data-row="' + i + '">' +
+        '<input type="checkbox" data-ci="' + i + '"' + (c.checked ? ' checked' : '') + '>' +
+        '<span class="cl">' + esc(candTitle(c)) +
+          '<span class="from">' + esc(candSrc(c)) + (c.dup ? ' <span class="dup">· 已存在</span>' : '') + '</span>' +
+        '</span>' +
+        '<button class="editbtn" data-edit="' + i + '">改</button></div>';
+    }).join('') +
+    '<button class="btn primary" id="btnCandAdd" style="width:100%;margin-top:16px"' +
+      (picked ? '' : ' disabled') + '>加入选中的 ' + picked + ' 条</button>';
+}
+
+function refreshCandDup(){
+  var p = state.projects.find(function(x){ return x.id === state.rulesId; });
+  if (!p) return;
+  (state.candidates || []).forEach(function(c){
+    var dup = c.kind === 'rule'
+      ? (p.rules || []).some(function(x){ return ruleKey(x) === ruleKey(c.data); })
+      : (p.defs || []).some(function(x){ return x.name === c.data.name; });
+    c.dup = dup;
+    if (dup) c.checked = false;
+  });
+}
+function applyCandField(c, f, v){
+  var d = c.data;
+  if (c.kind === 'def'){
+    if (f === 'name') d.name = v;
+    if (f === 'desc') d.desc = v;
+    return;
+  }
+  if (f === 'text'){ d.text = v; return; }
+  if (f === 'include'){ d.include = !!v; return; }
+  var n = parseInt(v, 10);
+  if (isNaN(n) || n < 0) n = 0;
+  if (f === 'from'){
+    if (d.type === 'single') d.row = n; else d.from = n;
+  }
+  if (f === 'every') d.every = n;
+  if (f === 'to') d.to = n;
+}
+
+function commitCandidates(){
+  var p = state.projects.find(function(x){ return x.id === state.rulesId; });
+  if (!p) return;
+  var nr = 0, nd = 0;
+  (state.candidates || []).forEach(function(c){
+    if (!c.checked) return;
+    if (c.kind === 'rule' && pushUniqueRule(p, c.data)) nr++;
+    if (c.kind === 'def' && pushUniqueDef(p, c.data)) nd++;
+  });
+  sortRules(p);
+  save();
+  state.candidates = [];
+  $('parseResult').innerHTML = '';
+  $('patternInput').value = '';
+  renderRuleList();
+  renderDefList();
+  renderPattern();
+  var msg = [];
+  if (nr) msg.push('规律 ' + nr + ' 条');
+  if (nd) msg.push('说明 ' + nd + ' 条');
+  toast(msg.length ? ('已加入 ' + msg.join('、')) : '没有新的条目');
+}
+
+/* 名词解释 */
+function renderDefList(){
+  var p = state.projects.find(function(x){ return x.id === state.rulesId; });
+  var box = $('defList');
+  if (!p){ box.innerHTML = ''; return; }
+  var defs = p.defs || [];
+  if (!defs.length){
+    box.innerHTML = '<div class="empty-line">还没有说明。添加后会显示在对应花样的下面。</div>';
+    return;
+  }
+  box.innerHTML = defs.map(function(d, i){
+    return '<div class="rule">' +
+      '<div class="tx"><span style="color:var(--slate)">' + esc(d.name) + '</span>' +
+        '　' + esc(d.desc) + '</div>' +
+      '<button class="del" data-di="' + i + '" aria-label="删除这条说明">' + CLOSE + '</button>' +
+    '</div>';
+  }).join('');
+}
+function addDef(){
+  var p = state.projects.find(function(x){ return x.id === state.rulesId; });
+  if (!p) return;
+  var name = $('defName').value.trim();
+  var desc = $('defDesc').value.trim();
+  if (!name || !desc){ toast('名称和做法都要填'); return; }
+  if (!pushUniqueDef(p, { name:name, desc:desc })){
+    toast('这个名称已经有了');
+    return;
+  }
+  save();
+  $('defName').value = '';
+  $('defDesc').value = '';
+  renderDefList();
+  renderPattern();
+  toast('已添加「' + name + '」');
+}
+function deleteDef(i){
+  var p = state.projects.find(function(x){ return x.id === state.rulesId; });
+  if (!p) return;
+  p.defs.splice(i, 1);
+  save();
+  renderDefList();
+  renderPattern();
+}
+
+function deleteRule(i){
+  var p = state.projects.find(function(x){ return x.id === state.rulesId; });
+  if (!p) return;
+  p.rules.splice(i, 1);
+  save();
+  renderRuleList();
+  renderPattern();
+}
+
+/* ============ 全部记录 ============ */
+function renderAllHistory(){
+  var rows = [];
+  state.projects.forEach(function(p){
+    (p.history || []).forEach(function(h){
+      rows.push({ name: p.name, row: h.row, note: h.note, ts: h.ts || 0 });
+    });
+  });
+  rows.sort(function(a, b){ return b.ts - a.ts; });
+  var box = $('allHistoryList');
+  if (!rows.length){
+    box.innerHTML = '<div class="empty-line">还没有任何记录。</div>';
+    return;
+  }
+  box.innerHTML = rows.map(function(r){
+    var note = r.note && r.note !== '无备注' ? esc(r.note) : '';
+    return '<div class="hist-item">' +
+      '<div class="hist-head"><span class="r">' + esc(r.name) + ' · 第 ' + esc(r.row) + ' 行</span>' +
+        '<span class="time">' + esc(fmtTime(r.ts || Date.now())) + '</span></div>' +
+      (note ? '<div class="hist-note">' + note + '</div>' : '') +
+    '</div>';
+  }).join('');
+}
+
+/* ============ 事件 ============ */
+function bindEvents(){
+  $('btnAdd').addEventListener('click', function(){ openEdit(null); });
+  $('btnEditCancel').addEventListener('click', closeEdit);
+  $('btnEditSave').addEventListener('click', submitEdit);
+  $('nameInput').addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); submitEdit(); }
+  });
+  $('maskEdit').addEventListener('click', function(e){ if (e.target === this) closeEdit(); });
+
+  $('btnConfirmNo').addEventListener('click', function(){
+    state.pendingDelete = null;
+    $('maskConfirm').classList.remove('show');
+  });
+  $('btnConfirmYes').addEventListener('click', doDelete);
+  $('maskConfirm').addEventListener('click', function(e){
+    if (e.target === this){ state.pendingDelete = null; this.classList.remove('show'); }
+  });
+
+  $('btnBack').addEventListener('click', function(){ renderProjects(); showPage('page-projects'); });
+  $('btnSave').addEventListener('click', saveProgress);
+  $('btnPlus').addEventListener('click', function(){ bumpRow(1); });
+  $('btnMinus').addEventListener('click', function(){ bumpRow(-1); });
+
+  $('btnPatternEdit').addEventListener('click', openPatternEditor);
+  $('btnPatBack').addEventListener('click', function(){ showPage('page-detail'); });
+  $('btnPatDone').addEventListener('click', function(){ renderPattern(); showPage('page-detail'); });
+  $('btnPatternAdd').addEventListener('click', addRules);
+  $('parseResult').addEventListener('change', function(e){
+    var cb = e.target.closest('input[data-ci]');
+    if (cb){
+      var i = parseInt(cb.getAttribute('data-ci'), 10);
+      if (state.candidates[i]) state.candidates[i].checked = cb.checked;
+      renderCandidates();
+      return;
+    }
+    var f = e.target.getAttribute('data-f');
+    if (f){
+      var row = e.target.closest('.cand');
+      var idx = parseInt(row.getAttribute('data-row'), 10);
+      var c = state.candidates[idx];
+      if (c) applyCandField(c, f, e.target.type === 'checkbox' ? e.target.checked : e.target.value);
+    }
+  });
+  $('parseResult').addEventListener('input', function(e){
+    var f = e.target.getAttribute('data-f');
+    if (!f || e.target.type === 'checkbox') return;
+    var row = e.target.closest('.cand');
+    if (!row) return;
+    var c = state.candidates[parseInt(row.getAttribute('data-row'), 10)];
+    if (c) applyCandField(c, f, e.target.value);
+  });
+  $('parseResult').addEventListener('click', function(e){
+    var ed = e.target.closest('[data-edit]');
+    if (ed){
+      var i = parseInt(ed.getAttribute('data-edit'), 10);
+      var c = state.candidates[i];
+      if (c){ c.editing = true; renderCandidates(); }
+      return;
+    }
+    var dn = e.target.closest('[data-done]');
+    if (dn){
+      var j = parseInt(dn.getAttribute('data-done'), 10);
+      var cc = state.candidates[j];
+      if (cc){
+        if (cc.kind === 'rule'){
+          var r = cc.data;
+          if (r.type === 'every' && (!r.from || !r.every)){ toast('起始行和间隔都要填'); return; }
+          if (r.type === 'range' && (!r.from || !r.to)){ toast('起止行都要填'); return; }
+          if (r.type === 'single' && !r.row){ toast('第几行要填'); return; }
+          if (!r.text){ toast('花样内容要填'); return; }
+        } else if (!cc.data.name){ toast('名称要填'); return; }
+        cc.editing = false;
+        refreshCandDup();
+        renderCandidates();
+      }
+      return;
+    }
+    if (e.target.closest('#btnCandToggle')){
+      var cs = state.candidates || [];
+      var all = cs.every(function(x){ return x.checked; });
+      cs.forEach(function(x){ x.checked = !all; });
+      renderCandidates();
+      return;
+    }
+    if (e.target.closest('#btnCandAdd')) commitCandidates();
+  });
+  $('btnDefAdd').addEventListener('click', addDef);
+  $('defList').addEventListener('click', function(e){
+    var b = e.target.closest('.del');
+    if (!b) return;
+    deleteDef(parseInt(b.getAttribute('data-di'), 10));
+  });
+  $('btnRuleAdd').addEventListener('click', addRuleFromForm);
+  $('ruleType').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-type]');
+    if (b) setRuleType(b.getAttribute('data-type'));
+  });
+  $('btnTogglePaste').addEventListener('click', function(){
+    var w = $('pasteWrap');
+    var open = (w.style.display === 'none');
+    w.style.display = open ? 'block' : 'none';
+    this.textContent = open ? '收起文字输入' : '或者粘贴一句人话，自动识别';
+    if (open) w.classList.add('appear');
+  });
+  $('fText').addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); addRuleFromForm(); }
+  });
+  ['fStart','fEnd','fEvery'].forEach(function(id){
+    $(id).addEventListener('input', rulePreview);
+  });
+  $('fInclude').addEventListener('change', function(){
+    $('fIncludeText').textContent = this.checked ? '包含起始行本身（起始行就要钩一次）' : '不包含起始行（起始行之后数满才钩）';
+    rulePreview();
+  });
+  $('ruleList').addEventListener('click', function(e){
+    var b = e.target.closest('.del');
+    if (!b) return;
+    deleteRule(parseInt(b.getAttribute('data-i'), 10));
+  });
+  $('btnDefAdd').addEventListener('click', addDef);
+  $('defList').addEventListener('click', function(e){
+    var b = e.target.closest('.del');
+    if (!b) return;
+    deleteDef(parseInt(b.getAttribute('data-di'), 10));
+  });
+
+  $('btnAllHistory').addEventListener('click', function(){ renderAllHistory(); showPage('page-history'); });
+
+  $('btnSettings').addEventListener('click', function(){
+    $('setAwake').checked = state.settings.awake;
+    $('setLock').checked = state.settings.lock;
+    showPage('page-settings');
+  });
+  $('btnSetBack').addEventListener('click', function(){ showPage('page-projects'); });
+  $('setAwake').addEventListener('change', function(){
+    state.settings.awake = this.checked;
+    saveSettings();
+    if (this.checked){ requestAwake(); toast('计数页会尽量保持常亮'); }
+    else { releaseAwake(); toast('已关闭常亮'); }
+    syncAwake();
+  });
+  $('setLock').addEventListener('change', function(){
+    if (this.checked){
+      var ok = startLockMode();
+      if (!ok){ this.checked = false; state.settings.lock = false; saveSettings(); return; }
+      state.settings.lock = true; saveSettings();
+      toast('已开启，去锁屏看看媒体控件');
+    } else {
+      stopLockMode();
+      state.settings.lock = false; saveSettings();
+      toast('已关闭锁屏计数');
+    }
+  });
+  $('btnHistBack').addEventListener('click', function(){ showPage('page-projects'); });
+
+  $('tabProjects').addEventListener('click', function(){ renderProjects(); showPage('page-projects'); });
+  $('tabDetail').addEventListener('click', function(){
+    if (!state.currentId){ toast('请先选择一个项目'); return; }
+    renderPattern();
+    showPage('page-detail');
+  });
+}
+
+/* ============ 启动 ============ */
+function init(){
+  state.projects = load();
+  loadSettings();
+  buildIconPicker();
+  bindEvents();
+  renderProjects();
+  if (state.settings.lock) startLockMode();
+  if (state.settings.awake) syncAwake();
+}
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>

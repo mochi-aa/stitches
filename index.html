@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="钩织计数">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23faf9f7' rx='22'/><path d='M50 22 C38 22 30 32 30 44 C30 60 50 78 50 78 C50 78 70 60 70 44 C70 32 62 22 50 22 Z' fill='%233d4a5c'/></svg>">
+    <title>钩织计数</title>
+    <style>
+        :root {
+            --km-slate-blue: #3d4a5c;
+            --km-warm-white: #faf9f7;
+            --km-blush: #d4a5a5;
+            --km-sage: #a8c5b8;
+            --km-sand: #e8d4b8;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+        html, body {
+            background-color: var(--km-warm-white);
+            color: var(--km-slate-blue);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+            font-weight: 300;
+            letter-spacing: 0.02em;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 6rem;
+        }
+        .page {
+            display: none;
+            animation: fadeIn 0.4s ease-out;
+        }
+        .page.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from {opacity:0; transform: translateY(6px);}
+            to {opacity:1; transform: translateY(0);}
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 22px;
+            border: 1px solid rgba(61,74,92,0.08);
+            box-shadow: 0 4px 12px rgba(61,74,92,0.06);
+            padding: 1.75rem;
+            margin-bottom: 1.5rem;
+        }
+        .card-title {
+            font-size: 1.05rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+        }
+        .btn {
+            border-radius: 22px;
+            box-shadow: 0 1px 4px rgba(61,74,92,0.06);
+            font-weight: 400;
+            letter-spacing: 0.02em;
+            transition: all 0.3s ease-in-out;
+            border: none;
+            padding: 0.75rem 1.25rem;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background-color: var(--km-slate-blue);
+            color: var(--km-warm-white);
+        }
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--km-slate-blue);
+            border:1px solid rgba(61,74,92,0.15);
+        }
+        input,textarea,select {
+            border-radius: 22px;
+            border:1px solid rgba(61,74,92,0.10);
+            background-color: var(--km-warm-white);
+            color: var(--km-slate-blue);
+            font-weight:300;
+            letter-spacing:0.02em;
+            padding:0.75rem 1rem;
+            width:100%;
+            outline:none;
+            transition:border 0.3s;
+        }
+        input:focus,textarea:focus,select:focus {
+            border-color:rgba(212,165,165,0.5);
+        }
+        .row-counter-wrap {
+            text-align:center;
+            padding:1.5rem 1rem;
+            background:#fff;
+            border-radius:22px;
+            border:1px solid rgba(61,74,92,0.08);
+            margin-bottom:1.5rem;
+        }
+        .row-number {
+            font-variant-numeric: tabular-nums;
+            font-size:clamp(3.5rem,14vw,5rem);
+            font-weight:500;
+            color:var(--km-slate-blue);
+            display:inline-block;
+            transition:transform 0.2s ease;
+        }
+        .row-number.press {
+            transform:scale(0.94);
+        }
+        .counter-unit {
+            font-size:1.2rem;
+            margin-left:0.5rem;
+            opacity:0.7;
+        }
+        .counter-buttons {
+            display:flex;
+            gap:2rem;
+            justify-content:center;
+            margin-top:1.5rem;
+        }
+        .circle-btn {
+            width:72px;
+            height:72px;
+            border-radius:50%;
+            border:1px solid rgba(61,74,92,0.12);
+            background:#fff;
+            font-size:2rem;
+            color:var(--km-slate-blue);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            cursor:pointer;
+            transition:all 0.3s ease;
+        }
+        .circle-btn:active {
+            transform:scale(0.94);
+            background:rgba(61,74,92,0.04);
+        }
+        .circle-btn:disabled {
+            opacity:0.35;
+            pointer-events:none;
+        }
+        .tag-row {
+            display:flex;
+            gap:0.4rem;
+            flex-wrap:nowrap;
+            overflow-x:auto;
+            padding-bottom:0.2rem;
+            margin-bottom:1rem;
+        }
+        .tag-item {
+            flex:0 0 auto;
+            padding:0.4rem 0.7rem;
+            border-radius:14px;
+            border:1px solid rgba(61,74,92,0.12);
+            font-size:0.82rem;
+            white-space:nowrap;
+            cursor:pointer;
+        }
+        .tag-item.active {
+            background:rgba(61,74,92,0.08);
+        }
+        .project-item {
+            background:#fff;
+            border:1px solid rgba(61,74,92,0.08);
+            border-radius:22px;
+            padding:1.25rem;
+            margin-bottom:1rem;
+            position:relative;
+            touch-action:pan-y;
+        }
+        .project-swipe-action {
+            position:absolute;
+            right:0;
+            top:0;
+            bottom:0;
+            display:flex;
+            align-items:center;
+            background:#e28484;
+            color:white;
+            padding:0 1.2rem;
+            border-radius:0 22px 22px 0;
+            transform:translateX(100%);
+            transition:transform 0.3s;
+        }
+        .project-item.swiped .project-swipe-action {
+            transform:translateX(0);
+        }
+        .bottom-nav {
+            position:fixed;
+            left:0;
+            bottom:0;
+            width:100%;
+            background:#ffffff;
+            border-top:1px solid rgba(61,74,92,0.08);
+            display:flex;
+            z-index:100;
+        }
+        .nav-btn {
+            flex:1;
+            padding:0.8rem;
+            text-align:center;
+            background:none;
+            border:none;
+            color:rgba(61,74,92,0.55);
+            font-size:0.85rem;
+        }
+        .nav-btn.active {
+            color:var(--km-slate-blue);
+        }
+        .modal-mask {
+            position:fixed;
+            inset:0;
+            background:rgba(0,0,0,0.25);
+            z-index:200;
+            display:none;
+            align-items:center;
+            justify-content:center;
+            padding:1rem;
+        }
+        .modal-mask.active {
+            display:flex;
+        }
+        .modal-box {
+            width:100%;
+            max-width:520px;
+            background:#fff;
+            border-radius:24px;
+            padding:1.8rem;
+            max-height:85vh;
+            overflow-y:auto;
+        }
+        .parse-preview-item {
+            display:flex;
+            align-items:flex-start;
+            gap:0.6rem;
+            padding:0.7rem 0;
+            border-bottom:1px solid rgba(61,74,92,0.06);
+        }
+        .hint-text {
+            font-size:0.82rem;
+            opacity:0.6;
+            margin-top:0.3rem;
+        }
+        .history-item {
+            padding:0.9rem 0;
+            border-bottom:1px solid rgba(61,74,92,0.06);
+        }
+        .empty-tip {
+            text-align:center;
+            padding:2.5rem 1rem;
+            opacity:0.45;
+        }
+        .spacer-sm {
+            height:1rem;
+        }
+        .spacer-md {
+            height:1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 项目列表页 -->
+        <div class="page active" id="page-projects">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;">
+                <h2 style="font-weight:400;">钩织项目</h2>
+                <button class="btn btn-outline" id="btn-open-setting">设置</button>
+            </div>
+            <div id="project-list-wrap"></div>
+            <button class="btn btn-primary" style="width:100%;margin-top:1rem;" id="btn-add-project">新建钩织项目</button>
+        </div>
+
+        <!-- 计数详情页 -->
+        <div class="page" id="page-detail">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+                <button class="btn btn-outline" id="btn-back-list">返回</button>
+                <h3 id="detail-proj-name" style="font-weight:400;"></h3>
+                <button class="btn btn-outline" id="btn-open-rule-modal">花样规律</button>
+            </div>
+
+            <!-- 当前花样卡片（挪到计数器上方） -->
+            <div class="card">
+                <div class="card-title">当前行花样</div>
+                <div id="current-pattern-view" class="hint-text">无花样规则</div>
+            </div>
+
+            <div class="row-counter-wrap">
+                <div class="row-number" id="row-num">1</div>
+                <span class="counter-unit">行</span>
+                <div class="counter-buttons">
+                    <button class="circle-btn" id="btn-minus">−</button>
+                    <button class="circle-btn" id="btn-plus">+</button>
+                </div>
+            </div>
+
+            <div class="spacer-sm"></div>
+            <div class="card">
+                <div class="card-title">行数备注</div>
+                <textarea placeholder="填写当前行备注" id="note-input" rows="3"></textarea>
+                <div class="spacer-sm"></div>
+                <button class="btn btn-primary" id="btn-save-progress">保存进度</button>
+            </div>
+
+            <div class="card">
+                <div class="card-title">历史记录</div>
+                <div id="history-wrap"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <div class="bottom-nav">
+        <button class="nav-btn active" data-target="page-projects">项目列表</button>
+        <button class="nav-btn" data-target="page-detail">当前项目</button>
+    </div>
+
+    <!-- 新建/编辑项目弹窗 -->
+    <div class="modal-mask" id="modal-project">
+        <div class="modal-box">
+            <h3 style="margin-bottom:1rem;font-weight:400;">项目</h3>
+            <div style="margin-bottom:1rem;">
+                <label style="font-size:0.9rem;opacity:0.7;">项目名称</label>
+                <div class="spacer-sm"></div>
+                <input type="text" id="proj-name-input" placeholder="例如：围巾、宝宝鞋">
+            </div>
+            <div style="display:flex;gap:0.8rem;">
+                <button class="btn btn-outline" id="modal-proj-cancel" style="flex:1;">取消</button>
+                <button class="btn btn-primary" id="modal-proj-save" style="flex:1;">保存</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 花样规律弹窗 -->
+    <div class="modal-mask" id="modal-rule">
+        <div class="modal-box">
+            <h3 style="margin-bottom:1rem;font-weight:400;">花样规律管理</h3>
+            <!-- 表单标签一行排布 -->
+            <div class="tag-row">
+                <div class="tag-item active" data-type="range">连续行</div>
+                <div class="tag-item" data-type="interval">每隔几行</div>
+                <div class="tag-item" data-type="single">单行</div>
+                <div class="tag-item" data-type="odd">单数行</div>
+                <div class="tag-item" data-type="even">双数行</div>
+            </div>
+
+            <div id="form-range">
+                <div style="margin-bottom:0.75rem;">
+                    <label style="font-size:0.9rem;opacity:0.7;">起始行</label>
+                    <div class="spacer-sm"></div>
+                    <input type="number" id="r-start" placeholder="起始">
+                </div>
+                <div style="margin-bottom:0.75rem;">
+                    <label style="font-size:0.9rem;opacity:0.7;">结束行</label>
+                    <div class="spacer-sm"></div>
+                    <input type="number" id="r-end" placeholder="结束">
+                </div>
+            </div>
+
+            <div id="form-interval" style="display:none;">
+                <div style="margin-bottom:0.75rem;">
+                    <label style="font-size:0.9rem;opacity:0.7;">起始行</label>
+                    <div class="spacer-sm"></div>
+                    <input type="number" id="i-start" placeholder="起始行">
+                </div>
+                <div style="margin-bottom:0.75rem;">
+                    <label style="font-size:0.9rem;opacity:0.7;">间隔行数</label>
+                    <div class="spacer-sm"></div>
+                    <input type="number" id="i-step" placeholder="每N行">
+                </div>...
